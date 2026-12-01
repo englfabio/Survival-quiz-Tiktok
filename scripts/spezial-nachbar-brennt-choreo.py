@@ -272,11 +272,11 @@ camA = [
   # Karte: Dummy kratzt sich am Kopf, Feuer dahinter
   *shot(0, sA - 0.003, F([*body(*D0), [NB[0] - 2.5, 3.8, FRONT]], -22, 4, ANS), push=0.04),
   # Tag 1: Laufen (seitlich, Pylonen + Turm dahinter)
-  *shot(sA, c_feu - 0.003, F([[RUN0[0] + 3.5, 0, UE_RUNZ - 0.5], [RUN1[0], 1.9, UE_RUNZ + 0.5], *body(*AUS_RUN)], 4, 6, ANS), push=0.03),
+  *shot(sA, c_feu - 0.003, F([[-2.0, 0, UE_RUNZ - 0.5], [RUN1[0] - 1.0, 1.9, UE_RUNZ + 0.5], *body(*AUS_RUN)], 4, 6, ANS), push=0.03),
   # Tag 90: Liegestütze (Ausbilder schaut)
   *shot(c_feu, c_durch - 0.003, F([[UE_PUSH[0] - 0.3, 0, UE_PUSH[1] - 0.4], [UE_PUSH[0] + 1.9, 1.0, UE_PUSH[1] + 0.4], *body(*AUS_PUSH)], 18, 8, ANS), push=0.05),
   # Tag 365: Schlauch ausrollen
-  *shot(c_durch, c_wenn - 0.003, F([[HX0 - 0.3, 0, UE_HOSEZ - 0.4], [HX1 + 1.1, 1.5, UE_HOSEZ + 0.4], *body(*AUS_HOSE)], 8, 10, ANS), push=0.04),
+  *shot(c_durch, c_wenn - 0.003, F([[-1.2, 0, UE_HOSEZ - 0.4], [HX1 + 1.1, 1.5, UE_HOSEZ + 0.4], *body(*AUS_HOSE)], 8, 10, ANS), push=0.04),
   # zurück auf der Straße: rennt mit Helm an (eng, das Haus des Dummys dahinter)
   *shot(c_wenn, c_ist - 0.003, ([3.4, 1.4, 4.6], [3.4, 1.2, -4.0], 48, None), push=0.04),
   # alles vorbei: Ruine raucht, Dummy verlegen, Nachbarn davor
@@ -340,7 +340,7 @@ camB = [
   # Fertig ist das spontane …: Totale – alle halten die Stöcke rüber, Schild
   *shot(c_fer, c_nach - 0.003, ([6.0, 2.4, 9.5], [10.6, 2.2, -6.5], 52, None), push=0.04),
   # Nachbarschafts-Grillen: über die Schulter auf die goldbraunen Marshmallows vor den Flammen
-  *shot(c_nach, 1, ([12.6, 2.1, -1.4], [10.2, 1.7, -8.2], 52, None), push=0.06),
+  *shot(c_nach, 1, ([9.0, 2.6, -1.6], [10.1, 1.7, -8.2], 50, None), push=0.06),
 ]
 expB = {
  'camera': camB, 'actors': cB.build(), 'stage': STAGE,
