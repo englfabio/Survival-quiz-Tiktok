@@ -20,7 +20,7 @@ const flat = (color: string, extra: Partial<THREE.MeshStandardMaterialParameters
 export const CEILING = 2.6;
 
 // ---------------------------------------------------------------- Flammen
-type Tongue = {x: number; y: number; z: number; s: number; h: number; ph: number; f: number; c: number; lean: number; dir: number};
+export type Tongue = {x: number; y: number; z: number; s: number; h: number; ph: number; f: number; c: number; lean: number; dir: number};
 
 const FLAME_COLORS = ['#ff4d1a', '#ff7a1a', '#ffab2e', '#ffd84a'];
 
@@ -28,7 +28,7 @@ const FLAME_COLORS = ['#ff4d1a', '#ff7a1a', '#ffab2e', '#ffd84a'];
  * Flammenzungen (unbeleuchtet, leuchtend), flackern über die Zeit.
  * pts = Fußpunkte der Zungen, jeweils mit Größe; amount 0…1 blendet sie ein.
  */
-const FlameTongues = ({tongues, time, amount}: {tongues: Tongue[]; time: number; amount: number}) => {
+export const FlameTongues = ({tongues, time, amount}: {tongues: Tongue[]; time: number; amount: number}) => {
   const ref = useRef<THREE.InstancedMesh>(null);
   const geo = useMemo(() => {
     const g = new THREE.ConeGeometry(1, 1, 5, 1);

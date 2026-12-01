@@ -56,6 +56,7 @@ import {SteamPuffs} from './GamingProps';
 import {Aquarium, CarKey, FlakeTrail, GoldfishBowl, goldfishPose, Podium} from './FishProps';
 import {AppStream, BedPhone, DizzyStars, Duvet, ImpactStar, Pillow, ReverseBurst, TwinkleStar} from './BedPhoneProps';
 import {BrickMountain, BrickTub, GiantScissors, KeepOutSign, LegoBrick, Zipline} from './LegoProps';
+import {BurntRuin, GrillSign, HouseFire, HoseRoll} from './BrandProps';
 import {FacadeSplat, GarbageTruck, HouseDoorWall, LivingFurniture, NeighborHouse, ShotCup, TrashBag} from './MuellProps';
 import {FavSock, LaundryBasket, SoftenerBottle, Sock, SOCK_COLORS, SweaterPillow, TowelBlanket, WashingMachine} from './WaschProps';
 import {BoxingBell, BreakWall, Copier, GlassDoor, ReverseCard, SweatDrops, Swirl, TaskStack} from './ChefProps';
@@ -396,6 +397,18 @@ export const ACTORS = {
   appregen: {height: 0, climbOffset: 0, speedLineHeight: 0},
   bettdecke: {height: 0.1, climbOffset: 0, speedLineHeight: 0},
   kissen: {height: 0.1, climbOffset: 0, speedLineHeight: 0},
+  // ---- Spezial: Nachbar brennt ----
+  hausfeuer: {height: 3.0, climbOffset: 0, speedLineHeight: 0},
+  hausfeuer2: {height: 3.0, climbOffset: 0, speedLineHeight: 0},
+  hausfeuer3: {height: 3.0, climbOffset: 0, speedLineHeight: 0},
+  hausfeuer4: {height: 3.0, climbOffset: 0, speedLineHeight: 0},
+  ruine: {height: 1.0, climbOffset: 0, speedLineHeight: 0},
+  schlauch: {height: 0.3, climbOffset: 0, speedLineHeight: 0},
+  grillschild: {height: 1.4, climbOffset: 0, speedLineHeight: 0},
+  ausbilder: {height: 1.25, climbOffset: 0.2, speedLineHeight: 1.0},
+  anwohner1: {height: 1.25, climbOffset: 0.2, speedLineHeight: 1.0},
+  anwohner2: {height: 1.25, climbOffset: 0.2, speedLineHeight: 1.0},
+  anwohner3: {height: 1.25, climbOffset: 0.2, speedLineHeight: 1.0},
 } as const;
 
 /** Butler (Spezial Tür drücken): Dummy-Körper hellgrau, schwarzer Frack mit Schößen, weißes Hemd, schwarze Fliege, weiße Handschuhe, ohne Mütze */
@@ -426,6 +439,16 @@ const COLLEAGUES: Record<string, {color: string; uniform: Uniform}> = {
   kollege1: {color: '#8fd0c0', uniform: {jacket: '#9cc3e6', dark: '#6f9cc4', collar: '#f4f6f8', pants: '#3a3f46', cap: '#9cc3e6', band: '#9cc3e6', trim: '#9cc3e6', tie: '#2f4f8f', nocap: true}},
   kollege2: {color: '#f2b38a', uniform: {jacket: '#c66a8a', dark: '#9a4d68', collar: '#f6e9ee', pants: '#2f3542', cap: '#c66a8a', band: '#c66a8a', trim: '#c66a8a', nocap: true, hair: '#3a2618'}},
   kollege3: {color: '#b8a6e0', uniform: {jacket: '#6a8f4a', dark: '#4d6b35', collar: '#eef0e6', pants: '#4a3d30', cap: '#6a8f4a', band: '#6a8f4a', trim: '#6a8f4a', nocap: true}},
+};
+
+/** Feuerwehr-Ausbilder (Spezial Nachbar brennt): dunkelblaue Einsatzjacke mit gelben Reflexstreifen, roter Feuerwehrhelm, ohne Logo/Wappen */
+const FIRE_INSTRUCTOR: {color: string; uniform: Uniform} = {color: '#b9c3cc', uniform: {jacket: '#1f2f4f', dark: '#16223a', collar: '#e8f25a', pants: '#1f2f4f', cap: '#1f2f4f', band: '#e8f25a', trim: '#e8f25a', firehelmet: '#d32a1f'}};
+/** Nachbarn auf der Straße (Spezial Nachbar brennt): anwohner1 = Besitzer des brennenden Hauses im Bademantel mit Hausschuhen,
+ *  anwohner2 Strickjacke, anwohner3 Kapuzenpulli – Pastell-Dummys ohne Gesicht, können alle Dummy-Bewegungen (auch "roast") */
+const ANWOHNER: Record<string, {color: string; uniform: Uniform}> = {
+  anwohner1: {color: '#8fb8e0', uniform: {jacket: '#5a9fd6', dark: '#3f7cb0', collar: '#f4f6f8', pants: '#5a9fd6', cap: '#5a9fd6', band: '#5a9fd6', trim: '#5a9fd6', nocap: true, robe: true, slippers: '#c0392b'}},
+  anwohner2: {color: '#f2b38a', uniform: {jacket: '#6a8f4a', dark: '#4d6b35', collar: '#eef0e6', pants: '#4a3d30', cap: '#6a8f4a', band: '#6a8f4a', trim: '#6a8f4a', nocap: true, hair: '#8a8f96'}},
+  anwohner3: {color: '#c9a3d9', uniform: {jacket: '#e0703a', dark: '#b4542a', collar: '#f2e6d6', pants: '#2c3e5a', cap: '#e0703a', band: '#e0703a', trim: '#e0703a', nocap: true}},
 };
 
 /** Wartende Fahrgast-Dummys (Bahnsteig): Dummy-Körper in Pastellfarben, Mantel/Jacke + Hose, ohne Mütze – können alle Dummy-Bewegungen */
@@ -462,7 +485,7 @@ const ROBE: Uniform = {jacket: '#9c4a5a', dark: '#7a3343', collar: '#efe0d2', pa
 const COURIER_COLOR = '#c4d0bf';
 const COURIER_UNIFORM: Uniform = {jacket: '#5b7389', dark: '#3e5164', collar: '#dfe6ec', pants: '#3a434d', cap: '#5b7389', band: '#3e5164', trim: '#8fa5b8'};
 /** Figuren mit Dummy-Körper (können zittern + Blitze bekommen) */
-const DUMMY_LIKE = ['dummy', 'nachbar', 'arzt', 'kumpel', 'bahnmitarbeiterin', 'bundespolizist', 'polizist', 'polizistin', 'chef', 'gartennachbar', 'paketnachbar', 'paketbote', 'fahrgast1', 'fahrgast2', 'fahrgast3', 'truckfahrer', 'besucher1', 'besucher2', 'besucher3', 'kollege1', 'kollege2', 'kollege3', 'stiefbruder', 'agent', 'agent2', 'agent3', 'butler'];
+const DUMMY_LIKE = ['dummy', 'nachbar', 'arzt', 'kumpel', 'bahnmitarbeiterin', 'bundespolizist', 'polizist', 'polizistin', 'chef', 'gartennachbar', 'paketnachbar', 'paketbote', 'fahrgast1', 'fahrgast2', 'fahrgast3', 'truckfahrer', 'besucher1', 'besucher2', 'besucher3', 'kollege1', 'kollege2', 'kollege3', 'stiefbruder', 'agent', 'agent2', 'agent3', 'butler', 'ausbilder', 'anwohner1', 'anwohner2', 'anwohner3'];
 /** Chef: Dummy-Körper grau, dunkelgrauer Anzug, weißes Hemd, rote Krawatte, ohne Mütze */
 const BOSS_COLOR = '#9aa1a8';
 const BOSS_SUIT: Uniform = {jacket: '#4a5058', dark: '#30353b', collar: '#f4f6f8', pants: '#3a3f46', cap: '#4a5058', band: '#4a5058', trim: '#4a5058', tie: '#c8102e', nocap: true};
@@ -835,6 +858,8 @@ export const Actor = ({
           slime={v.slime}
           muscle={v.muscle}
           redrope={v.redrope}
+          firehelm={v.firehelm}
+          toast={v.toast}
         />
       )}
       {name === 'gartennachbar' && (
@@ -966,6 +991,16 @@ export const Actor = ({
       {name === 'pullikissen' && <SweaterPillow />}
       {name === 'lieblingssocke' && <group rotation={[deg(v.tilt), 0, 0]}><FavSock glow={v.glow} time={zt} size={v.size} /></group>}
       {name === 'socke' && <group scale={1 + v.size}><Sock color={SOCK_COLORS[Math.round(v.mark) % SOCK_COLORS.length]} /></group>}
+      {ANWOHNER[name] && (
+        <Dummy pose={dummyPoseBlended(state.motion, state.motionTime, state.speed, state.prev)} color={ANWOHNER[name].color} uniform={ANWOHNER[name].uniform} brow={v.brow} toast={v.toast} />
+      )}
+      {name === 'ausbilder' && (
+        <Dummy pose={dummyPoseBlended(state.motion, state.motionTime, state.speed, state.prev)} color={FIRE_INSTRUCTOR.color} uniform={FIRE_INSTRUCTOR.uniform} brow={v.brow} />
+      )}
+      {/^hausfeuer\d?$/.test(name) && <HouseFire fire={v.fire} smoke={v.smoke} time={clock} size={v.size} seed={name.length + 2} />}
+      {name === 'ruine' && <BurntRuin smoke={v.smoke} time={clock} />}
+      {name === 'schlauch' && <HoseRoll fill={v.fill} turn={v.turn} />}
+      {name === 'grillschild' && <GrillSign text={actor.text ?? 'NACHBARSCHAFTS-\nGRILLEN'} time={state.motionTime} visible={state.motion === 'show'} />}
       {COLLEAGUES[name] && (
         <Dummy pose={dummyPoseBlended(state.motion, state.motionTime, state.speed, state.prev)} color={COLLEAGUES[name].color} uniform={COLLEAGUES[name].uniform} brow={v.brow} />
       )}

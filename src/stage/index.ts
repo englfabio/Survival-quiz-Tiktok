@@ -3,6 +3,7 @@ import {canalStage} from './Canal';
 import {stationDelayStage, stationFullStage, stationPlatformStage, stationStage} from './Station';
 import {railwayStage, roadStage} from './Railway';
 import {fieldStage, museumStage, streetHomeStage} from './Monstertruck';
+import {fireDrillStage} from './FireDrill';
 import {pigeonStreetStage, settlementStage, shedHallStage, trashStreetStage} from './Settlement';
 import {bigLivingStage, legoLivingStage} from './TrashLiving';
 import {atticStage} from './Attic';
@@ -89,6 +90,7 @@ export const STAGES: Record<string, StageDef> = {
   siedlung: settlementStage,
   taubenstrasse: pigeonStreetStage,
   muellstrasse: trashStreetStage,
+  uebungsplatz: fireDrillStage,
   'wohnzimmer-gross': bigLivingStage,
   'wohnzimmer-lego': legoLivingStage,
   dachboden: atticStage,

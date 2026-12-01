@@ -388,6 +388,12 @@ export type Motion =
   | 'tubpour' // Dummy: hebt die Kiste (0–0,7 s) und kippt sie nach vorn aus (0,7–1,4 s), tubPour(t)
   | 'fakir' // Dummy: steht entspannt, Handflächen vor der Brust aneinander, wiegt sich leicht
   | 'zipride' // Dummy: hängt an der Seilrutsche, Hände an der Griffstange (LEGO.zipHands), zieht ab 0,15 s die Beine an
+  | 'pushup' // Dummy: Liegestütze im Zeitraffer (Füße am Ursprung, Hände BRAND.pushHands vor den Füßen)
+  | 'hoseroll' // Dummy: gebückt gehen und eine Schlauchrolle vor sich herschieben (Rolle BRAND.hoseAhead vor den Füßen)
+  | 'marshwalk' // Dummy: gehen mit Marshmallow-Tüte links
+  | 'marshstand' // Dummy: stehen mit Marshmallow-Tüte links
+  | 'handout' // Dummy: Tüte links, reicht rechts einen Marshmallow-Stock nach vorn
+  | 'roast' // Dummy (+ Anwohner): extralangen Marshmallow-Stock entspannt nach vorn ins Warme halten
   | 'perch' // Taube: sitzen, Kopf nicken/picken, gurren
   | 'flap' // Taube: auf der Stelle flattern
   | 'talk' // Tauben-Anführer: mit den Flügeln gestikulieren
@@ -686,6 +692,10 @@ export type ActorKey = {
   muscle?: number;
   /** Spezial Legostein: dickes rotes Seil um den rechten Oberschenkel (wird gewickelt) 0 … 1 */
   redrope?: number;
+  /** Dummy: roter Feuerwehrhelm 0 … 1 (Spezial Nachbar brennt) */
+  firehelm?: number;
+  /** Dummy/Anwohner: Röstgrad des Marshmallows am Stock 0 weiß … 1 goldbraun */
+  toast?: number;
   /** Tür „druecktuer“: Laufschiene wird angeschraubt 0 … 1 (ab 0,85 hängt das Blatt in der Schiene) */
   rail?: number;
   /** Tür „druecktuer“: Schiebetür rollt zur Seite 0 … 1 */
@@ -693,7 +703,7 @@ export type ActorKey = {
 };
 
 /** Zahlenwerte einer Figur, die von Zeitpunkt zu Zeitpunkt weich übergehen */
-export const ACTOR_VALUES = ['tilt', 'window', 'door', 'water', 'pressure', 'pain', 'jacket', 'pants', 'breath', 'cold', 'spray', 'armbite', 'redness', 'plaster', 'dressing', 'fire', 'smoke', 'zap', 'lever', 'lean', 'gloves', 'teeth', 'gap', 'gray', 'mark', 'wrap', 'lid', 'size', 'below', 'good', 'foam', 'lunge', 'blut', 'fill', 'lock', 'heart', 'heave', 'squish', 'pack', 'sip', 'hand', 'drop', 'rope', 'rumble', 'window2', 'handle', 'side', 'leaves', 'pin', 'question', 'blue', 'leash', 'brow', 'stash', 'money', 'pen', 'wind', 'drift', 'blink', 'capon', 'partyhat', 'gardenhat', 'ring', 'broken', 'circle', 'write', 'lush', 'paint', 'suit', 'glasses', 'splat', 'press', 'glow', 'lokcap', 'jogger', 'hazmat', 'sweat', 'turn', 'pitch', 'jaw', 'klecks', 'wings', 'shrink', 'goggles', 'rail', 'slide', 'fold', 'belt', 'helm', 'nod', 'angry', 'legs', 'slime', 'muscle', 'thin', 'redrope'] as const;
+export const ACTOR_VALUES = ['tilt', 'window', 'door', 'water', 'pressure', 'pain', 'jacket', 'pants', 'breath', 'cold', 'spray', 'armbite', 'redness', 'plaster', 'dressing', 'fire', 'smoke', 'zap', 'lever', 'lean', 'gloves', 'teeth', 'gap', 'gray', 'mark', 'wrap', 'lid', 'size', 'below', 'good', 'foam', 'lunge', 'blut', 'fill', 'lock', 'heart', 'heave', 'squish', 'pack', 'sip', 'hand', 'drop', 'rope', 'rumble', 'window2', 'handle', 'side', 'leaves', 'pin', 'question', 'blue', 'leash', 'brow', 'stash', 'money', 'pen', 'wind', 'drift', 'blink', 'capon', 'partyhat', 'gardenhat', 'ring', 'broken', 'circle', 'write', 'lush', 'paint', 'suit', 'glasses', 'splat', 'press', 'glow', 'lokcap', 'jogger', 'hazmat', 'sweat', 'turn', 'pitch', 'jaw', 'klecks', 'wings', 'shrink', 'goggles', 'rail', 'slide', 'fold', 'belt', 'helm', 'nod', 'angry', 'legs', 'slime', 'muscle', 'thin', 'redrope', 'firehelm', 'toast'] as const;
 export type ActorValue = (typeof ACTOR_VALUES)[number];
 
 export type CameraKey = {

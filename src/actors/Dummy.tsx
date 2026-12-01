@@ -30,6 +30,7 @@ import {RaceHelmet, WineGlass} from './TruckProps';
 import {FoodBit, type FoodKind} from './SpueleProps';
 import {BRICK_COLS, BrickPiece, DoormatMesh} from './HausProps';
 import {ShotCup} from './MuellProps';
+import {FireHelmet, MarshBag, MarshStick} from './BrandProps';
 
 /**
  * Crashtest-Dummy aus einfachen Körperformen. Kein Gesicht.
@@ -80,7 +81,7 @@ export type DummyPose = {
   /** Brustkorb hebt sich (schnelles Atmen): 0 = normal … 1 = ganz eingeatmet */
   chest: number;
   /** Gegenstand in der rechten Hand (Erste Hilfe): Pflaster, Desinfektionsspray, Kompresse, Impfpass */
-  item: '' | 'plaster' | 'spray' | 'compress' | 'pass' | 'towel' | 'tooth' | 'tissue' | 'box' | 'tab' | 'milk' | 'paper' | 'tabpack' | 'finger' | 'coolpack' | 'water' | 'wad' | 'pen' | 'syringe' | 'recap' | 'photo' | 'spraycan' | 'emptycup' | 'spoon' | 'marker' | 'stamp' | 'folder' | 'cupnote' | 'coin' | 'letterread' | 'saw' | 'letter' | 'parcelR' | 'stir' | 'mug' | 'wine' | 'foodbit' | 'gunk' | 'washup' | 'foodcan';
+  item: '' | 'plaster' | 'spray' | 'compress' | 'pass' | 'towel' | 'tooth' | 'tissue' | 'box' | 'tab' | 'milk' | 'paper' | 'tabpack' | 'finger' | 'coolpack' | 'water' | 'wad' | 'pen' | 'syringe' | 'recap' | 'photo' | 'spraycan' | 'emptycup' | 'spoon' | 'marker' | 'stamp' | 'folder' | 'cupnote' | 'coin' | 'letterread' | 'saw' | 'letter' | 'parcelR' | 'stir' | 'mug' | 'wine' | 'foodbit' | 'gunk' | 'washup' | 'foodcan' | 'marshstick';
   /** Beschriftung des Gegenstands in der Hand (z. B. Brief "1. Mahnung") */
   label?: string;
   /** Glas in der Hand kippen (Trinken): 0 = aufrecht … 1 = stark gekippt */
@@ -119,7 +120,9 @@ export type DummyPose = {
   /** ganzer Körper um die Hochachse drehen (Bogenmaß, z. B. Drehung vor dem Roundhouse-Kick) */
   yaw?: number;
   /** Gegenstand in der LINKEN Hand (Spezial Müll: Shot-Becher, kippt mit pose.cup, Füllstand pose.fill) */
-  itemL?: '' | 'shot';
+  itemL?: '' | 'shot' | 'marshbag';
+  /** Marshmallow-Stock in der rechten Hand (Spezial Nachbar brennt): Neigung nach oben (Bogenmaß), Stock zeigt nach vorn */
+  stickPitch?: number;
 };
 
 const base = (): DummyPose => ({
@@ -6267,8 +6270,97 @@ const legoPose = (motion: Motion, time: number, speed: number): DummyPose | null
   return null;
 };
 
+/**
+ * Spezial „Nachbar brennt“ (comichaft, harmlos; Details in brandPose):
+ *  - pushup:     Liegestütze im Zeitraffer (ein Zyklus 0,42 s). Füße am Ursprung, Körper liegt schräg nach vorn (+z), Hände am Boden
+ *                bei BRAND.pushHands (z ≈ 1,36 m vor den Füßen) – also die Figur auf die Fußposition setzen.
+ *  - hoseroll:   geht gebückt und schiebt mit beiden Händen eine Schlauchrolle vor sich her (Rollen-Mitte BRAND.hoseAhead vor den Füßen).
+ *  - marshwalk / marshstand: geht / steht mit der Marshmallow-Tüte in der linken Hand.
+ *  - handout:    Tüte links, rechte Hand reicht einen Marshmallow-Stock schräg nach vorn oben, kleiner Diener.
+ *  - roast:      hält entspannt einen extralangen Marshmallow-Stock (rechts) nach vorn ins Warme (Neigung BRAND.roastPitch), linke Hand
+ *                in der Hüfte, dreht den Stock leicht – Röstgrad über Wert "toast".
+ */
+export const BRAND = {pushHands: 1.36, hoseAhead: 0.72, roastPitch: 0.2, stickLen: 3.1, roastHand: [-0.2, 1.14, 0.44] as P3};
+const brandPose = (motion: Motion, time: number, speed: number): DummyPose | null => {
+  const breathe = Math.sin(time * 2.2) * 0.012;
+  switch (motion) {
+    case 'pushup': {
+      const p = base();
+      const cyc = 0.42;
+      const dn = 0.5 - 0.5 * Math.cos(((time % cyc) / cyc) * Math.PI * 2);
+      p.pitch = 1.13 + 0.19 * dn;
+      p.hipY = 0.98;
+      p.legL = L3(0, 0.06, 0);
+      p.legR = L3(0, -0.06, 0);
+      reachR(p, [-0.27, 0.05, BRAND.pushHands], 0.33, [0.9, -0.4, 0.2]);
+      reachL(p, [0.27, 0.05, BRAND.pushHands], 0.33, [0.9, -0.4, 0.2]);
+      p.headX = -0.45;
+      p.fists = false;
+      return p;
+    }
+    case 'hoseroll': {
+      const w = dummyPose('walk', time, speed);
+      const p = base();
+      p.legL = w.legL;
+      p.legR = w.legR;
+      p.hipY = w.hipY - 0.04;
+      p.torsoX = 0.95;
+      p.headX = -0.55;
+      const r = 0.3;
+      const bob = Math.sin(time * 7) * 0.015;
+      reachR(p, [-0.11, 2 * r + bob, BRAND.hoseAhead - 0.2], 0.33, [-0.6, -0.4, -0.6]);
+      reachL(p, [0.11, 2 * r - bob, BRAND.hoseAhead - 0.2], 0.33, [-0.6, -0.4, -0.6]);
+      p.fists = false;
+      return p;
+    }
+    case 'marshwalk':
+    case 'marshstand': {
+      const w = dummyPose(motion === 'marshwalk' ? 'walk' : 'stand', time, speed);
+      const p = {...w};
+      reachL(p, [0.3, 0.86, 0.12], 0.33);
+      p.itemL = 'marshbag';
+      p.fists = true;
+      return p;
+    }
+    case 'handout': {
+      const p = base();
+      const k = easeInOut(clamp(time / 0.3));
+      reachL(p, [0.3, 0.86, 0.12], 0.33);
+      p.itemL = 'marshbag';
+      reachR(p, [-0.16, 1.18 + 0.08 * k, 0.32 + 0.24 * k], 0.33, [0.4, -1, -0.5]);
+      p.item = 'marshstick';
+      p.stickPitch = 1.05;
+      p.torsoX = 0.12 * k + breathe;
+      p.headX = 0.18 * k;
+      p.fists = true;
+      p.legL = L3(-0.05, 0.08, 0.05);
+      p.legR = L3(0.08, -0.08, 0.05);
+      return p;
+    }
+    case 'roast': {
+      const p = base();
+      const k = easeInOut(clamp(time / 0.45));
+      const [x, y, z] = BRAND.roastHand;
+      reachR(p, lerp3t([-0.22, 0.92, 0.08], [x, y + Math.sin(time * 1.3) * 0.015, z], k), 0.33, [0.4, -1, -0.5]);
+      reachL(p, lerp3t([0.22, 0.92, 0.08], [0.3, 0.98, -0.05], k), 0.33, [1, -0.2, -0.6]);
+      p.item = 'marshstick';
+      p.stickPitch = BRAND.roastPitch + Math.sin(time * 1.7) * 0.02;
+      p.foreZ += Math.sin(time * 2.4) * 0.15;
+      p.fists = true;
+      p.torsoX = -0.04 + breathe;
+      p.torsoY = 0.05 * Math.sin(time * 0.9);
+      p.headX = -0.04;
+      p.headY = 0.12 * Math.sin(time * 0.7);
+      p.legL = L3(-0.04, 0.1, 0.04);
+      p.legR = L3(0.05, -0.1, 0.04);
+      return p;
+    }
+  }
+  return null;
+};
+
 export const dummyPose = (motion: Motion, time: number, speed: number): DummyPose => {
-  const g = legoPose(motion, time, speed) ?? handyPose(motion, time) ?? muellPose(motion, time, speed) ?? cookiePose(motion, time) ?? usbPose(motion, time) ?? doorPose(motion, time) ?? blackHolePose(motion, time) ?? kleckerPose(motion, time) ?? fishPose(motion, time, speed) ?? pigeonPose(motion, time) ?? gamePose(motion, time) ?? waschPose(motion, time, speed) ?? chefPose(motion, time) ?? hausPose(motion, time) ?? spuelePose(motion, time) ?? gardenPose(motion, time, speed) ?? moatPose(motion, time, speed) ?? firstAidPose(motion, time, speed) ?? firePose(motion, time, speed) ?? stromPose(motion, time) ?? zahnPose(motion, time) ?? tabPose(motion, time) ?? panicPose(motion, time) ?? magnetPose(motion, time) ?? stationPose(motion, time, speed) ?? pistolPose(motion, time) ?? geldPose(motion, time, speed) ?? platformPose(motion, time, speed) ?? spritzePose(motion, time, speed) ?? weckerPose(motion, time) ?? nachbarPose(motion, time, speed) ?? wgPose(motion, time, speed) ?? paketPose(motion, time, speed) ?? bahnPose(motion, time, speed) ?? truckPose(motion, time, speed);
+  const g = brandPose(motion, time, speed) ?? legoPose(motion, time, speed) ?? handyPose(motion, time) ?? muellPose(motion, time, speed) ?? cookiePose(motion, time) ?? usbPose(motion, time) ?? doorPose(motion, time) ?? blackHolePose(motion, time) ?? kleckerPose(motion, time) ?? fishPose(motion, time, speed) ?? pigeonPose(motion, time) ?? gamePose(motion, time) ?? waschPose(motion, time, speed) ?? chefPose(motion, time) ?? hausPose(motion, time) ?? spuelePose(motion, time) ?? gardenPose(motion, time, speed) ?? moatPose(motion, time, speed) ?? firstAidPose(motion, time, speed) ?? firePose(motion, time, speed) ?? stromPose(motion, time) ?? zahnPose(motion, time) ?? tabPose(motion, time) ?? panicPose(motion, time) ?? magnetPose(motion, time) ?? stationPose(motion, time, speed) ?? pistolPose(motion, time) ?? geldPose(motion, time, speed) ?? platformPose(motion, time, speed) ?? spritzePose(motion, time, speed) ?? weckerPose(motion, time) ?? nachbarPose(motion, time, speed) ?? wgPose(motion, time, speed) ?? paketPose(motion, time, speed) ?? bahnPose(motion, time, speed) ?? truckPose(motion, time, speed);
   if (g) return g;
   const p = base();
   const breathe = Math.sin(time * 2.2) * 0.012;
@@ -6728,7 +6820,7 @@ export const dummyPoseBlended = (
  * Uniform für Figuren mit Dummy-Körper (Bahnmitarbeiterin, Bundespolizist …): Farben für Jacke, Säume, Kragen, Hose,
  * Mütze (Schirmmütze) + Mützenband, optional Halstuch und Zopf. Ohne Logos und ohne echte Abzeichen.
  */
-export type Uniform = {jacket: string; dark: string; collar: string; pants: string; cap: string; band: string; scarf?: string; hair?: string; trim?: string; /** Krawatte (Farbe) */ tie?: string; /** ohne Schirmmütze (z. B. Anzug) */ nocap?: boolean; noCap?: boolean; /** Bademantel: Jacke wird zum Mantel bis übers Knie, Gürtel in Kragenfarbe, keine Hose */ robe?: boolean; /** Hausschuhe (Farbe) statt Schuhen */ slippers?: string; /** Rennhelm (Farbe), z. B. Monstertruck-Fahrer */ helmet?: string; /** schwarze Sonnenbrille (z. B. Regierungs-Dummy im Tauben-Video) */ shades?: boolean; /** Fliege (Farbe), z. B. Butler */ bowtie?: string; /** Handschuhe (Farbe) mit Stulpe, z. B. weiße Butler-Handschuhe */ gloveColor?: string; /** Frack-Schöße hinten (Butler) */ tails?: boolean};
+export type Uniform = {jacket: string; dark: string; collar: string; pants: string; cap: string; band: string; scarf?: string; hair?: string; trim?: string; /** Krawatte (Farbe) */ tie?: string; /** ohne Schirmmütze (z. B. Anzug) */ nocap?: boolean; noCap?: boolean; /** Bademantel: Jacke wird zum Mantel bis übers Knie, Gürtel in Kragenfarbe, keine Hose */ robe?: boolean; /** Hausschuhe (Farbe) statt Schuhen */ slippers?: string; /** Rennhelm (Farbe), z. B. Monstertruck-Fahrer */ helmet?: string; /** Feuerwehrhelm (Farbe), z. B. Feuerwehr-Ausbilder */ firehelmet?: string; /** schwarze Sonnenbrille (z. B. Regierungs-Dummy im Tauben-Video) */ shades?: boolean; /** Fliege (Farbe), z. B. Butler */ bowtie?: string; /** Handschuhe (Farbe) mit Stulpe, z. B. weiße Butler-Handschuhe */ gloveColor?: string; /** Frack-Schöße hinten (Butler) */ tails?: boolean};
 const useMats = (color = YELLOW, coat = false, uni?: Uniform, pantsColor?: string) =>
   useMemo(
     () => ({
@@ -7584,7 +7676,21 @@ const LeftShot = ({pose, time}: {pose: DummyPose; time: number}) => {
   );
 };
 
-const HandItem = ({pose, time, zap = 0, zapTime = 0, tooth}: {pose: DummyPose; time: number; zap?: number; zapTime?: number; tooth?: ToothLook}) => {
+/** Marshmallow-Tüte in der linken Hand (bleibt aufrecht) */
+const LeftBag = ({pose}: {pose: DummyPose}) => {
+  const tip = armPoint(pose.armL, 1, pose.foreZL, 0.36);
+  const level = new THREE.Quaternion()
+    .setFromEuler(new THREE.Euler(pose.torsoX, pose.torsoY, pose.torsoZ))
+    .invert()
+    .multiply(new THREE.Quaternion().setFromEuler(new THREE.Euler(-pose.pitch, 0, 0)));
+  return (
+    <group position={tip} quaternion={level}>
+      <MarshBag />
+    </group>
+  );
+};
+
+const HandItem = ({pose, time, zap = 0, zapTime = 0, tooth, toast = 0}: {pose: DummyPose; time: number; zap?: number; zapTime?: number; tooth?: ToothLook; toast?: number}) => {
   const hand = armPoint(pose.armR, -1, pose.foreZ, 0.33);
   if (!pose.item) return null;
   // Gegenstand bleibt in der Welt aufrecht (Oberkörper-Neigung ausgleichen)
@@ -7826,6 +7932,16 @@ const HandItem = ({pose, time, zap = 0, zapTime = 0, tooth}: {pose: DummyPose; t
       <group position={tip} quaternion={level}>
         <group position={[0.0, -0.06, 0.03]} rotation={[0.9, 0, 0]} scale={1.3}>
           <FoodCan sprinkle={pose.mist} time={time} />
+        </group>
+      </group>
+    );
+  }
+  if (pose.item === 'marshstick') {
+    const tip = armPoint(pose.armR, -1, pose.foreZ, 0.33);
+    return (
+      <group position={tip} quaternion={level}>
+        <group position={[0, 0, -0.06]} rotation={[-(pose.stickPitch ?? 0.2), 0, 0]}>
+          <MarshStick toast={toast} />
         </group>
       </group>
     );
@@ -8301,7 +8417,13 @@ export const Dummy = ({
   slime = 0,
   muscle = 0,
   redrope = 0,
+  firehelm = 0,
+  toast = 0,
 }: {
+  /** roter Feuerwehrhelm 0 … 1 (bei < 1 schwebt er noch über dem Kopf; Spezial Nachbar brennt) */
+  firehelm?: number;
+  /** Marshmallow am Stock: 0 weiß … 1 goldbraun geröstet */
+  toast?: number;
   /** dickes rotes Seil um den rechten Oberschenkel 0 … 1 (wird gewickelt; Spezial Legostein, comichaft) */
   redrope?: number;
   /** grüner Cartoon-Schleim an der rechten Hand + Tropfen 0 … 1 (Spezial Müll) */
@@ -8496,7 +8618,7 @@ export const Dummy = ({
           )}
           <ToolItem pose={pose} />
           <FingerLItem pose={pose} />
-          <HandItem pose={pose} time={time} zap={zap} zapTime={zapTime} tooth={tooth} />
+          <HandItem pose={pose} time={time} zap={zap} zapTime={zapTime} tooth={tooth} toast={toast} />
           {zap > 0.01 && (
             <ZapAura
               anchors={[
@@ -8543,6 +8665,7 @@ export const Dummy = ({
           {pose.spade && <HeldSpade pose={pose} />}
           {slime > 0.01 && <HandSlime pose={pose} amount={slime} time={time} />}
           {pose.itemL === 'shot' && <LeftShot pose={pose} time={time} />}
+          {pose.itemL === 'marshbag' && <LeftBag pose={pose} />}
           {muscle > 0.01 &&
             [-1, 1].map((k) => (
               <mesh key={`pec${k}`} material={m.body} position={[k * 0.1, 0.4, 0.11 + 0.03 * muscle]} scale={[1 + 0.6 * muscle, 0.75 + 0.3 * muscle, 0.5 + 0.6 * muscle]} castShadow>
@@ -8568,8 +8691,14 @@ export const Dummy = ({
                 <meshStandardMaterial color="#241512" roughness={0.8} />
               </mesh>
             )}
-            {uniform && !uniform.nocap && !uniform.noCap && !uniform.helmet && <UniformCap m={m} hair={!!uniform.hair} />}
+            {uniform && !uniform.nocap && !uniform.noCap && !uniform.helmet && !uniform.firehelmet && <UniformCap m={m} hair={!!uniform.hair} />}
             {uniform?.helmet && <RaceHelmet color={uniform.helmet} />}
+            {uniform?.firehelmet && <FireHelmet color={uniform.firehelmet} />}
+            {firehelm > 0.01 && (
+              <group position={[0, (1 - clamp(firehelm)) * 0.35, 0]}>
+                <FireHelmet />
+              </group>
+            )}
             {hazmat > 0.5 && <HazmatHood />}
             {partyhat > 0.01 && (
               <group position={[0.02, 0.12 + (1 - clamp(partyhat)) * 0.3, 0.01]} rotation={[-0.12, 0, -0.18]}>
