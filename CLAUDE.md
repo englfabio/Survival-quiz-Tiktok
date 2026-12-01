@@ -67,7 +67,7 @@ Die richtige Antwort soll nicht immer an derselben Stelle stehen (vom Inhaber ge
 - geldkoffer-million → 2. Push
 - bahnsteigkante-sog → 1. Push
 - spritze-spielplatz → 3. Push
-- (spezial-wecker, spezial-nachbars-rasen, spezial-mitbewohner-joghurt, spezial-paket-nachbar, spezial-bahn-verspaetung, spezial-monstertruck, spezial-spuele, spezial-haus-weg, spezial-chef, spezial-trex-stau, spezial-waschmaschine, spezial-pirat-token, spezial-tauben, spezial-goldfisch-auto, spezial-taube-angekackt, spezial-schwarzes-loch, spezial-tuer-druecken, spezial-usb-kabel, spezial-cookies, spezial-muell-fluessigkeit, spezial-handy-gesicht, spezial-legostein: Spezial, keine richtige Antwort – nicht gezählt)
+- (spezial-wecker, spezial-nachbars-rasen, spezial-mitbewohner-joghurt, spezial-paket-nachbar, spezial-bahn-verspaetung, spezial-monstertruck, spezial-spuele, spezial-haus-weg, spezial-chef, spezial-trex-stau, spezial-waschmaschine, spezial-pirat-token, spezial-tauben, spezial-goldfisch-auto, spezial-taube-angekackt, spezial-schwarzes-loch, spezial-tuer-druecken, spezial-usb-kabel, spezial-cookies, spezial-muell-fluessigkeit, spezial-handy-gesicht, spezial-legostein, spezial-nachbar-brennt: Spezial, keine richtige Antwort – nicht gezählt)
 
 ## Das Format (Ablauf eines Videos)
 
@@ -288,6 +288,12 @@ Es gibt eine Hilfsansicht, die diese Bereiche einblendet (Prop `showSafeZones`).
   Rückwand rechts ist das Objekt `haustuerwand` bei (1.65, −4.5), face 180 (durchbrechbar, Öffnung x −0.05 … 3.35, 3,3 m hoch); draußen Einfahrt x 1.65, Straße,
   Häuser gegenüber. Möbel = Objekt `wohnmoebel` bei (0, 0), face 180. Müllwagen fährt bei x 1.65 nach +z bis WZG.truckStop (1.65, 0.5), Greifer packt bei WZG.bag (−0.95, 0.8).
   Kamera unter der Decke halten (y < 3,6), Seitenwände von außen unsichtbar.
+  Feuerwehr-Übungsplatz (`uebungsplatz`, `src/stage/FireDrill.tsx`, `UEBUNG`, Atmo `wald-atmo`, Spezial Nachbar brennt): heller Betonplatz, rote Laufbahn
+  entlang x bei z UEBUNG.runZ (1.6), Pylonen-Slalom z 0 (x −8 … 8), Reifen-Hindernis (−11, −3), Backstein-Übungsturm (−7, −9) mit Leiter, Gerätehaus mit drei
+  roten Rolltoren (7, −11, Front z −7.5), Hydrant, Bank, Maschendrahtzaun, ohne Logo/Wappen. Liegestütz-Platz UEBUNG.pushup (0, 3.2), Schlauch-Bahn z 5.0.
+  Kameras vorn (z > 4); Kamera nicht hinter z −6.5 (Turm/Gerätehaus).
+  Straße mit brennendem Nachbarhaus (Spezial Nachbar brennt): Bühne `siedlung` + Objekte `haus` (0) und `haus1` … `haus4` (±12, ±24) bei z −12.5, face 180,
+  Feuer = Objekt `hausfeuer` an derselben Stelle (siehe Objekte unten).
   Einfamilienhaus (`haus`): neuer Wert `lid` 0 … 1 = Haustür geht nach außen auf, dahinter warmer dunkler Flur.
   Aus dem Park jetzt exportiert und wiederverwendbar: `TrashBin`, `FarHouses` (mit `day` = Tagesansicht).
   Zwei Gärten nebeneinander (`nachbargarten`, `src/stage/NeighborGarden.tsx`, Atmo = `wald-atmo`; Nacht-Variante `nachbargarten-nacht` mit Mond,
@@ -617,6 +623,21 @@ Es gibt eine Hilfsansicht, die diese Bereiche einblendet (Prop `showSafeZones`).
   Text, `fill` 0 → 1), Funkeln am Nachthimmel (`funkelstern`, `fill` 0 → 1, `size`), fliegende App-Symbole/Foto-Kacheln (`appregen`, Bewegung `burst`, `mark` 1 =
   Fotos), Bettdecke mit Mond-/Sternmuster (`bettdecke`, Ursprung = Mitte des Fußendes, reicht nach +x bis `fill` 0 … 1 = 0,35 … 1,45 m, `squish`), Kopfkissen
   (`kissen`, Ursprung = Unterseite, `squish`).
+- **Objekte (Spezial Nachbar brennt, `src/actors/BrandProps.tsx`, comichaft, ohne Logos):** Haus-Feuer (`hausfeuer`, `hausfeuer2` … `hausfeuer4`;
+  gleiche Lage wie das Einfamilienhaus, face 180; `fire` 0 … 1.5 = bunte Cartoon-Flammen aus Fenstern + Dach, Fenster glühen orange, `smoke` = dicke Comic-
+  Rauchsäule, `size` z. B. −0.5 = nur Flämmchen), Comic-Ruine (`ruine`: Kohlehaufen, einsamer Kamin, Haustür steht allein im Rahmen, Glutpunkte, `smoke` =
+  dünne Rauchfähnchen), Übungsschlauch (`schlauch`: Rolle, `fill` = Meter ausgerollter Schlauch hinter der Rolle, `turn` = Drehung in Grad; rollt nach
+  face-Richtung), Aufsteller „NACHBARSCHAFTS-GRILLEN“ (`grillschild`, motion `show` ploppt auf, Feld `text`), Feuerwehrhelm (`FireHelmet`; Dummy-Wert
+  `firehelm` 0 … 1, Uniform-Feld `firehelmet`), Marshmallow am extralangen Stock (3,1 m, Pose-Gegenstand `marshstick`, Röstgrad = Wert `toast` 0 weiß … 1
+  goldbraun), Marshmallow-Tüte links (`itemL` `marshbag`), wiederverwendbarer Comic-Rauch `CartoonSmoke`. Preisschild `preisschild` mit `text`
+  „MENGENRABATT“ wiederverwendet. `FlameTongues` aus ChristmasProps.tsx jetzt exportiert.
+- **Figuren (Spezial Nachbar brennt):** Feuerwehr-Ausbilder (`ausbilder`: dunkelblaue Einsatzjacke, gelbe Reflexstreifen, roter Feuerwehrhelm, ohne
+  Wappen), Nachbarn `anwohner1` (Bademantel + rote Hausschuhe), `anwohner2` (grüne Strickjacke, graue Haare), `anwohner3` (oranger Pulli) – alle können
+  alle Dummy-Bewegungen inkl. `roast` (Wert `toast`).
+- **Bewegungen (Spezial Nachbar brennt, `brandPose` in Dummy.tsx, Maße `BRAND`):** Liegestütze im Zeitraffer (`pushup`, Füße am Ursprung, Hände
+  1,36 m davor), Schlauchrolle gebückt vor sich herschieben (`hoseroll`, Rolle 0,72 m vor den Füßen), mit Marshmallow-Tüte gehen/stehen (`marshwalk`,
+  `marshstand`), Marshmallow-Stock über die Schulter reichen (`handout`), extralangen Stock entspannt ins Warme halten (`roast`).
+  `CounterBadge` (Shot-Feld `counter`) kann jetzt zweizeilig („TAG\n365“, kleinere Schrift).
 - **Objekte (Spezial Müll-Flüssigkeit, `src/actors/MuellProps.tsx`, comichaft, ohne Logos/Aufdruck):** voller Müllsack (`muellsack`, Ursprung = Boden,
   Knoten oben 0,62 m; `fill` = Ecke reißt + Schleim quillt, `mark` = grün-gelbe Tropfen fallen, `squish` = platt an die Wand geklatscht, `tilt`/`turn` = Drehung,
   in der Hand `hand` 1 + `drop` 0.6), Fassaden-Klecks (`fassadenklecks`, x-y-Ebene, zeigt nach +z → an einer Fassade Richtung −z: face 0; `fill` 0–0,12 klatscht auf,
@@ -1169,6 +1190,12 @@ Es gibt eine Hilfsansicht, die diese Bereiche einblendet (Prop `showSafeZones`).
   Szene nicht** – Kartenbild zeigt nur die Ausgangslage (A: hält den Fuß, B: trägt Kiste herein, C: zeigt auf den Stein), erst die Szene zeigt die Lösung; Texte
   sollen die Antwort nicht 1 : 1 wiederholen (kurze Antworten oder Synonyme). Standbilder in review/spezial-legostein/phase1/.
   Finales Video: review/final/spezial-legostein.mp4.
+- Spezial Nachbar brennt (Durchlauf-Modus): 645 neue Zeichen (ca. 258 Credits laut ElevenLabs; Abstimmung + Outro aus Cache), Texte Buchstabe für Buchstabe
+  vom Inhaber; Outro + angehängt „Neue Video-Ideen? Ab in die Kommentare!“ (Spezial-Regel 5, stand nicht im gelieferten Outro). Normale Pausen (`padAfter` 0,3 s,
+  `sceneLead` 0,6 s, Abstimmung 5,6 s) → 64,3 s MIT Abstimmung. Kontrolle scribe_v2 (alle neuen Clips): korrekt. Choreografie:
+  `python3 scripts/spezial-nachbar-brennt-choreo.py` (prüft `check_b`: Marshmallow-Spitze über den Zaun, vor der Fassade; `check_c`: die anderen Häuser
+  brennen erst ab dem Schnitt zur Totale – wie es dazu kam, wird nicht gezeigt; `check_cams`). Bühnenwechsel in A zum Übungsplatz und zurück. Karten extrem
+  kurz (Wunsch Inhaber), Kartenbild nur Ausgangslage. Standbilder in review/spezial-nachbar-brennt/phase1/. Finales Video: review/final/spezial-nachbar-brennt.mp4.
 - Cloud-Hinweis: Node braucht `--use-env-proxy` (steht schon in den npm-Befehlen).
 
 ## Soundeffekte (ElevenLabs)
@@ -1241,6 +1268,8 @@ Es gibt eine Hilfsansicht, die diese Bereiche einblendet (Prop `showSafeZones`).
   `stein-pieks` (Plastik-Klick + Comic-Schmerz-Zing), `katapult-sprung` (Feder-Boing + Lotusflöte), `seil-wickeln`, `schere-schnapp` (Spielzeug-Schere), `steine-schuetten`,
   `seilrutsche` (Laufkatze am Stahlseil), `zen-gong` (Klangschale) (Spezial Legostein; wiederverwendet: `kissen-plumps`, `plopp`, `himmel-chor`, `paket-abstellen`,
   `klemmstein-klick`, `absperrband`, `whoosh`, `klick`; Bühne nutzt `uhr-ticken`).
+  `brand-prasseln` (Cartoon-Hausbrand, 4 s), `trillerpfeife`, `schlauch-rollen`, `kasse-kling` (Spezial Nachbar brennt; wiederverwendet: `feuer-auflodern`,
+  `tick`, `plopp`, `zeitraffer`, `schritte-rennen`, `leere-wind`, `puff`, `geschenk-rascheln`, `staunen`, `handy-waehlen`, `warteschleife`, `gold-fanfare`).
   `gainDb` in `sfx.config.json` macht einen Effekt beim Kopieren lauter (kostenlos, braucht ffmpeg).
 - Tonspur zum Anhören: `npx remotion render <id> review/<id>/stimme/<id>-tonspur.mp3 --codec=mp3`
 - Szenario-spezifisch: `"sfx": [{ "t": 0.6, "id": "baer-brummen", "volume": 0.5 }]` in einem
@@ -1445,7 +1474,8 @@ src/stage/            Bühnen (Forest.tsx = Wald-Baukasten + Wald, Clearing.tsx 
                       Highway.tsx = Autobahn + Weltraum; Laundry.tsx = Waschkeller + riesiges Trommel-Inneres;
                       Settlement.tsx auch Tauben-Straße mit Strommasten + Baum; Attic.tsx = Dachboden;
                       Goldfish.tsx = Supermarkt-Parkplatz (+ Boxring), kurvige Landstraße mit Parkplatz, Aquarium von innen;
-                      Settlement.tsx auch Müll-Straße mit Nachbarhaus gegenüber; TrashLiving.tsx = großes Wohnzimmer mit Haustür-Wand + Variante wohnzimmer-lego)
+                      Settlement.tsx auch Müll-Straße mit Nachbarhaus gegenüber; TrashLiving.tsx = großes Wohnzimmer mit Haustür-Wand + Variante wohnzimmer-lego;
+                      FireDrill.tsx = Feuerwehr-Übungsplatz)
 src/actors/           Figuren (Dummy.tsx, Bear.tsx, Snake.tsx, Car.tsx, Weever.tsx = Petermännchen, Zombie.tsx) + Objekte
                       (Basin.tsx = Schüssel, Thermometer.tsx = Schild, GardenProps.tsx, CastleProps.tsx,
                       FirstAidProps.tsx = Erste Hilfe, ChristmasProps.tsx = Baum/Feuer/Rauch/Türen/Eimer/Geschenke/
@@ -1474,6 +1504,7 @@ src/actors/           Figuren (Dummy.tsx, Bear.tsx, Snake.tsx, Car.tsx, Weever.t
                       KleckerProps.tsx = Schulter-Klecks/Engelsflügel/fallender Klecks/Rechnungsblock/Kuli/Umschlag mit Briefmarke/Tauben-Ladestation mit Riesen-Stecker,
                       UsbProps.tsx = USB-Laptop/USB-Stecker mit Gurt+Helm/Gummihammer/weiche Mülltonne/Funken,
                       MuellProps.tsx = Müllsack/Fassaden-Klecks/Shot-Becher/Müllwagen mit Greifarm/Haustür-Wand/Nachbarhaus/Wohnzimmermöbel,
+                      BrandProps.tsx = Hausfeuer/Comic-Ruine/Feuerwehrhelm/Übungsschlauch/Marshmallow-Stock + Tüte/Grillschild/Comic-Rauch,
                       LegoProps.tsx = Klemmstein/Steinberg/Steinkiste/Riesen-Schere/Sperrgebiet-Schild/Seilrutsche,
                       BedPhoneProps.tsx = Betthandy/Riesenhandy/Rollentausch-Effekt/Sternchen/Klatsch-Stern/Funkeln/fliegende Apps/Bettdecke/Kissen,
                       CookieProps.tsx = Handy mit Beinen/Milchschüssel/Kekse/Kekshaufen/Keksregen/Ordnerstapel/Daten-Ordner/Lupe/Tauziehseil/Rauferei-Wolke,
