@@ -1,0 +1,3444 @@
+{
+  "id": "spezial-nachbar-brennt",
+  "format": "spezial",
+  "category": "spezial",
+  "stage": "siedlung",
+  "padAfter": 0.3,
+  "sceneLead": 0.6,
+  "voteLen": 5.6,
+  "situation": {
+    "speech": "Das Haus deines Nachbarn brennt mal wieder. Qualmt und lodert wie immer. Was machst du?"
+  },
+  "options": [
+    {
+      "card": "Feuerwehrmann-Ausbildung",
+      "speech": "A: Du machst erst mal eine Ausbildung zum Feuerwehrmann und kommst dann helfen.",
+      "dummyAction": "Karte: Der Dummy steht vor dem comichaft brennenden Nachbarhaus und kratzt sich am Kopf. Szene: Zeitraffer auf dem Feuerwehr-Übungsplatz mit rotem Helm – Laufen (Tag 1), Liegestütze (Tag 90), Schlauch ausrollen (Tag 365), ein Ausbilder schaut zu und zeigt am Ende Daumen hoch. Dann rennt der Dummy fertig ausgebildet zurück in seine Straße – vom Nachbarhaus ist nur noch eine Comic-Ruine übrig (Kohlehaufen, einsamer Kamin, die Haustür steht allein im Rahmen). Er kratzt sich verlegen am Kopf. Niemand ist verletzt, alle Nachbarn stehen sicher auf dem Gehweg.",
+      "explanation": "Erst mal in Ruhe die Feuerwehrausbildung durchziehen. Wenn du dann endlich ankommst, ist schon alles vorbei.",
+      "sceneExtra": 0.0,
+      "choreography": {
+        "camera": [
+          {
+            "t": 0.0,
+            "pos": [
+              1.47,
+              3.03,
+              9.02
+            ],
+            "look": [
+              6.67,
+              1.12,
+              -5.98
+            ]
+          },
+          {
+            "t": 0.4144,
+            "pos": [
+              1.678,
+              2.954,
+              8.42
+            ],
+            "look": [
+              6.67,
+              1.12,
+              -5.98
+            ]
+          },
+          {
+            "t": 0.418,
+            "pos": [
+              3.09,
+              4.72,
+              38.22
+            ],
+            "look": [
+              0.61,
+              -0.82,
+              2.79
+            ]
+          },
+          {
+            "t": 0.5826,
+            "pos": [
+              3.016,
+              4.554,
+              37.157
+            ],
+            "look": [
+              0.61,
+              -0.82,
+              2.79
+            ]
+          },
+          {
+            "t": 0.5862,
+            "pos": [
+              5.43,
+              2.46,
+              13.98
+            ],
+            "look": [
+              1.66,
+              0.43,
+              2.39
+            ]
+          },
+          {
+            "t": 0.6803,
+            "pos": [
+              5.241,
+              2.358,
+              13.401
+            ],
+            "look": [
+              1.66,
+              0.43,
+              2.39
+            ]
+          },
+          {
+            "t": 0.6837,
+            "pos": [
+              7.66,
+              7.27,
+              40.09
+            ],
+            "look": [
+              0.82,
+              -0.95,
+              4.67
+            ]
+          },
+          {
+            "t": 0.766,
+            "pos": [
+              7.386,
+              6.941,
+              38.673
+            ],
+            "look": [
+              0.82,
+              -0.95,
+              4.67
+            ]
+          },
+          {
+            "t": 0.7692,
+            "pos": [
+              3.4,
+              1.4,
+              4.6
+            ],
+            "look": [
+              3.4,
+              1.2,
+              -4.0
+            ],
+            "fov": 48
+          },
+          {
+            "t": 0.9048,
+            "pos": [
+              3.4,
+              1.392,
+              4.256
+            ],
+            "look": [
+              3.4,
+              1.2,
+              -4.0
+            ],
+            "fov": 48
+          },
+          {
+            "t": 0.9074,
+            "pos": [
+              4.32,
+              4.32,
+              15.34
+            ],
+            "look": [
+              11.43,
+              1.75,
+              -8.1
+            ],
+            "fov": 46
+          },
+          {
+            "t": 1.0,
+            "pos": [
+              4.604,
+              4.217,
+              14.402
+            ],
+            "look": [
+              11.43,
+              1.75,
+              -8.1
+            ],
+            "fov": 46
+          }
+        ],
+        "actors": {
+          "haus": [
+            {
+              "t": 0,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4314,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4334,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7317,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7337,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": 0.0
+            }
+          ],
+          "haus1": [
+            {
+              "t": 0,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 2.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4314,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 2.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4334,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 2.0,
+              "y": -30.0,
+              "hand": 0
+            }
+          ],
+          "haus2": [
+            {
+              "t": 0,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4314,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4334,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7317,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7337,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": 0.0
+            }
+          ],
+          "haus3": [
+            {
+              "t": 0,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4314,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4334,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7317,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7337,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": 0.0
+            }
+          ],
+          "haus4": [
+            {
+              "t": 0,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4314,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4334,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7317,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7337,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": 0.0
+            }
+          ],
+          "hausfeuer": [
+            {
+              "t": 0,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 1.0,
+              "smoke": 1.0,
+              "size": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4314,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 1.0,
+              "smoke": 1.0,
+              "size": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4334,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 1.0,
+              "smoke": 1.0,
+              "size": 0.0,
+              "y": -30.0,
+              "hand": 0
+            }
+          ],
+          "anwohner1": [
+            {
+              "t": 0,
+              "x": 10.3,
+              "z": -3.85,
+              "motion": "stand",
+              "face": 345.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4314,
+              "x": 10.3,
+              "z": -3.85,
+              "motion": "stand",
+              "face": 345.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4334,
+              "x": 10.3,
+              "z": -3.85,
+              "motion": "stand",
+              "face": 345.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7317,
+              "x": 10.3,
+              "z": -3.85,
+              "motion": "stand",
+              "face": 345.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7337,
+              "x": 10.3,
+              "z": -3.85,
+              "motion": "stand",
+              "face": 345.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 10.3,
+              "z": -3.85,
+              "motion": "stand",
+              "face": 345.0,
+              "y": 0.0
+            }
+          ],
+          "anwohner2": [
+            {
+              "t": 0,
+              "x": 13.4,
+              "z": -3.6,
+              "motion": "stand",
+              "face": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4314,
+              "x": 13.4,
+              "z": -3.6,
+              "motion": "stand",
+              "face": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4334,
+              "x": 13.4,
+              "z": -3.6,
+              "motion": "stand",
+              "face": 0.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7317,
+              "x": 13.4,
+              "z": -3.6,
+              "motion": "stand",
+              "face": 0.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7337,
+              "x": 13.4,
+              "z": -3.6,
+              "motion": "stand",
+              "face": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 13.4,
+              "z": -3.6,
+              "motion": "stand",
+              "face": 0.0,
+              "y": 0.0
+            }
+          ],
+          "anwohner3": [
+            {
+              "t": 0,
+              "x": 15.6,
+              "z": -4.0,
+              "motion": "stand",
+              "face": 15.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4314,
+              "x": 15.6,
+              "z": -4.0,
+              "motion": "stand",
+              "face": 15.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.4334,
+              "x": 15.6,
+              "z": -4.0,
+              "motion": "stand",
+              "face": 15.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7317,
+              "x": 15.6,
+              "z": -4.0,
+              "motion": "stand",
+              "face": 15.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7337,
+              "x": 15.6,
+              "z": -4.0,
+              "motion": "stand",
+              "face": 15.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 15.6,
+              "z": -4.0,
+              "motion": "stand",
+              "face": 15.0,
+              "y": 0.0
+            }
+          ],
+          "dummy": [
+            {
+              "t": 0,
+              "x": 6.4,
+              "z": -4.1,
+              "motion": "stand",
+              "face": 48.8,
+              "y": 0.0
+            },
+            {
+              "t": 0.0224,
+              "x": 6.4,
+              "z": -4.1,
+              "motion": "sheepish",
+              "face": 48.8,
+              "y": 0.0
+            },
+            {
+              "t": 0.4299,
+              "x": 6.4,
+              "z": -4.1,
+              "motion": "sheepish",
+              "face": 48.8,
+              "y": 0.0
+            },
+            {
+              "t": 0.4314,
+              "x": -9.0,
+              "z": 1.6,
+              "motion": "run",
+              "face": 90,
+              "firehelm": 1.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 0.5706,
+              "x": 5.5,
+              "z": 1.6,
+              "motion": "run",
+              "face": 90,
+              "firehelm": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.5721,
+              "x": 0.0,
+              "z": 3.2,
+              "motion": "pushup",
+              "face": 90,
+              "firehelm": 1.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 0.6544,
+              "x": 0.0,
+              "z": 3.2,
+              "motion": "pushup",
+              "face": 90,
+              "firehelm": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.6559,
+              "x": -5.0,
+              "z": 5.0,
+              "motion": "hoseroll",
+              "face": 90,
+              "firehelm": 1.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 0.7322,
+              "x": 3.4,
+              "z": 5.0,
+              "motion": "hoseroll",
+              "face": 90,
+              "firehelm": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.7337,
+              "x": -1.5,
+              "z": -3.9,
+              "motion": "run",
+              "face": 90,
+              "firehelm": 1.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 0.8439,
+              "x": 7.6,
+              "z": -4.0,
+              "motion": "run",
+              "face": 90,
+              "firehelm": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8459,
+              "x": 7.6,
+              "z": -4.0,
+              "motion": "stand",
+              "face": 41.3,
+              "firehelm": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.911,
+              "x": 7.6,
+              "z": -4.0,
+              "motion": "sheepish",
+              "face": 41.3,
+              "firehelm": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 7.6,
+              "z": -4.0,
+              "motion": "sheepish",
+              "face": 41.3,
+              "firehelm": 1.0,
+              "y": 0.0
+            }
+          ],
+          "schlauch": [
+            {
+              "t": 0.0,
+              "x": -4.28,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 0.05,
+              "turn": 0.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.6539,
+              "x": -4.28,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 0.05,
+              "turn": 0.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.6559,
+              "x": -4.28,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 0.05,
+              "turn": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.6656,
+              "x": -3.23,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 1.1,
+              "turn": 200.5,
+              "y": 0.0
+            },
+            {
+              "t": 0.6754,
+              "x": -2.18,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 2.15,
+              "turn": 401.1,
+              "y": 0.0
+            },
+            {
+              "t": 0.6851,
+              "x": -1.13,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 3.2,
+              "turn": 601.6,
+              "y": 0.0
+            },
+            {
+              "t": 0.6948,
+              "x": -0.08,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 4.25,
+              "turn": 802.1,
+              "y": 0.0
+            },
+            {
+              "t": 0.7045,
+              "x": 0.97,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 5.3,
+              "turn": 1002.7,
+              "y": 0.0
+            },
+            {
+              "t": 0.7143,
+              "x": 2.02,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 6.35,
+              "turn": 1203.2,
+              "y": 0.0
+            },
+            {
+              "t": 0.724,
+              "x": 3.07,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 7.4,
+              "turn": 1403.7,
+              "y": 0.0
+            },
+            {
+              "t": 0.7337,
+              "x": 4.12,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 8.45,
+              "turn": 1604.3,
+              "y": 0.0
+            },
+            {
+              "t": 0.7357,
+              "x": 4.12,
+              "z": 5.0,
+              "motion": "park",
+              "face": 90,
+              "fill": 8.45,
+              "turn": 1604.3,
+              "y": -30.0,
+              "hand": 0
+            }
+          ],
+          "ausbilder": [
+            {
+              "t": 0.0,
+              "x": 1.2,
+              "z": 3.6,
+              "motion": "watchtap",
+              "face": 200,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.4294,
+              "x": 1.2,
+              "z": 3.6,
+              "motion": "watchtap",
+              "face": 200,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.4314,
+              "x": 1.2,
+              "z": 3.6,
+              "motion": "watchtap",
+              "face": 200,
+              "y": 0.0
+            },
+            {
+              "t": 0.5706,
+              "x": 1.2,
+              "z": 3.6,
+              "motion": "watchtap",
+              "face": 200,
+              "y": 0.0
+            },
+            {
+              "t": 0.5721,
+              "x": 2.5,
+              "z": 1.5,
+              "motion": "armscross",
+              "face": 217.4,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 0.6544,
+              "x": 2.5,
+              "z": 1.5,
+              "motion": "armscross",
+              "face": 217.4,
+              "y": 0.0
+            },
+            {
+              "t": 0.6559,
+              "x": 5.6,
+              "z": 3.2,
+              "motion": "stand",
+              "face": 252.2,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 0.6909,
+              "x": 5.6,
+              "z": 3.2,
+              "motion": "thumbsup",
+              "face": 252.2,
+              "y": 0.0
+            },
+            {
+              "t": 0.7337,
+              "x": 5.6,
+              "z": 3.2,
+              "motion": "thumbsup",
+              "face": 252.2,
+              "y": 0.0
+            },
+            {
+              "t": 0.7357,
+              "x": 5.6,
+              "z": 3.2,
+              "motion": "thumbsup",
+              "face": 252.2,
+              "y": -30.0,
+              "hand": 0
+            }
+          ],
+          "ruine": [
+            {
+              "t": 0.0,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "smoke": 1.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7317,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "smoke": 1.0,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.7337,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "smoke": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "smoke": 1.0,
+              "y": 0.0
+            }
+          ]
+        },
+        "stage": [
+          {
+            "t": 0,
+            "stage": "siedlung"
+          },
+          {
+            "t": 0.4314,
+            "stage": "uebungsplatz"
+          },
+          {
+            "t": 0.7337,
+            "stage": "siedlung"
+          }
+        ],
+        "counter": [
+          {
+            "t": 0.4426,
+            "text": "TAG\n1"
+          },
+          {
+            "t": 0.5758,
+            "text": "TAG\n90"
+          },
+          {
+            "t": 0.6596,
+            "text": "TAG\n365"
+          },
+          {
+            "t": 0.7337,
+            "text": ""
+          }
+        ],
+        "sfx": [
+          {
+            "t": 0.0299,
+            "id": "brand-prasseln",
+            "volume": 0.45
+          },
+          {
+            "t": 0.4351,
+            "id": "trillerpfeife",
+            "volume": 0.7
+          },
+          {
+            "t": 0.4389,
+            "id": "zeitraffer",
+            "volume": 0.5
+          },
+          {
+            "t": 0.4464,
+            "id": "schritte-rennen",
+            "volume": 0.6
+          },
+          {
+            "t": 0.5758,
+            "id": "zeitraffer",
+            "volume": 0.45
+          },
+          {
+            "t": 0.6596,
+            "id": "schlauch-rollen",
+            "volume": 0.8
+          },
+          {
+            "t": 0.7008,
+            "id": "trillerpfeife",
+            "volume": 0.5
+          },
+          {
+            "t": 0.7374,
+            "id": "schritte-rennen",
+            "volume": 0.7
+          },
+          {
+            "t": 0.8773,
+            "id": "leere-wind",
+            "volume": 0.7
+          },
+          {
+            "t": 0.9147,
+            "id": "puff",
+            "volume": 0.4
+          }
+        ],
+        "sharpCuts": true
+      }
+    },
+    {
+      "card": "Nachbar-Gutscheine",
+      "speech": "B: Du verteilst Marshmallows an die Straße und nennst es spontanes Nachbarschafts-Grillen.",
+      "dummyAction": "Karte: Der Dummy kommt mit einer Tüte Marshmallows auf Stöcken aus seinem Haus. Szene: Im Eiltempo reicht er den Nachbarn extralange Marshmallow-Stöcke, alle halten sie entspannt über den Gartenzaun Richtung Cartoon-Feuer, das Schild „NACHBARSCHAFTS-GRILLEN“ ploppt auf, sein Marshmallow wird goldbraun. Rein comichaft, alle stehen mit Abstand auf dem Gehweg.",
+      "explanation": "Marshmallows an die Straße verteilt. Fertig ist das spontane Nachbarschafts-Grillen.",
+      "sceneExtra": 0.0,
+      "choreography": {
+        "camera": [
+          {
+            "t": 0.0,
+            "pos": [
+              -0.56,
+              4.37,
+              20.79
+            ],
+            "look": [
+              3.16,
+              2.23,
+              -5.67
+            ]
+          },
+          {
+            "t": 0.5339,
+            "pos": [
+              -0.411,
+              4.284,
+              19.732
+            ],
+            "look": [
+              3.16,
+              2.23,
+              -5.67
+            ]
+          },
+          {
+            "t": 0.5375,
+            "pos": [
+              16.96,
+              4.4,
+              7.7
+            ],
+            "look": [
+              12.9,
+              1.4,
+              -4.79
+            ]
+          },
+          {
+            "t": 0.7841,
+            "pos": [
+              16.798,
+              4.28,
+              7.2
+            ],
+            "look": [
+              12.9,
+              1.4,
+              -4.79
+            ]
+          },
+          {
+            "t": 0.7872,
+            "pos": [
+              6.0,
+              2.4,
+              9.5
+            ],
+            "look": [
+              10.6,
+              2.2,
+              -6.5
+            ],
+            "fov": 52
+          },
+          {
+            "t": 0.8995,
+            "pos": [
+              6.184,
+              2.392,
+              8.86
+            ],
+            "look": [
+              10.6,
+              2.2,
+              -6.5
+            ],
+            "fov": 52
+          },
+          {
+            "t": 0.9021,
+            "pos": [
+              12.6,
+              2.1,
+              -1.4
+            ],
+            "look": [
+              10.2,
+              1.7,
+              -8.2
+            ],
+            "fov": 52
+          },
+          {
+            "t": 1.0,
+            "pos": [
+              12.456,
+              2.076,
+              -1.808
+            ],
+            "look": [
+              10.2,
+              1.7,
+              -8.2
+            ],
+            "fov": 52
+          }
+        ],
+        "actors": {
+          "haus": [
+            {
+              "t": 0,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": 0.0
+            }
+          ],
+          "haus1": [
+            {
+              "t": 0,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 2.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 2.0,
+              "y": 0.0
+            }
+          ],
+          "haus2": [
+            {
+              "t": 0,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": 0.0
+            }
+          ],
+          "haus3": [
+            {
+              "t": 0,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": 0.0
+            }
+          ],
+          "haus4": [
+            {
+              "t": 0,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": 0.0
+            }
+          ],
+          "hausfeuer": [
+            {
+              "t": 0,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 1.0,
+              "smoke": 1.0,
+              "size": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 1.0,
+              "smoke": 1.0,
+              "size": 0.0,
+              "y": 0.0
+            }
+          ],
+          "dummy": [
+            {
+              "t": 0,
+              "x": 0.0,
+              "z": -7.6,
+              "motion": "marshwalk",
+              "face": 180,
+              "y": 0.0
+            },
+            {
+              "t": 0.0827,
+              "x": 1.0,
+              "z": -4.3,
+              "motion": "marshwalk",
+              "face": 150,
+              "y": 0.0
+            },
+            {
+              "t": 0.425,
+              "x": 4.2,
+              "z": -4.2,
+              "motion": "marshwalk",
+              "face": 90,
+              "y": 0.0
+            },
+            {
+              "t": 0.427,
+              "x": 4.2,
+              "z": -4.2,
+              "motion": "marshstand",
+              "face": 90,
+              "y": 0.0
+            },
+            {
+              "t": 0.5298,
+              "x": 4.2,
+              "z": -4.2,
+              "motion": "marshstand",
+              "face": 90,
+              "y": 0.0
+            },
+            {
+              "t": 0.5351,
+              "x": 14.65,
+              "z": -3.5,
+              "motion": "handout",
+              "face": 0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 0.5707,
+              "x": 14.65,
+              "z": -3.5,
+              "motion": "handout",
+              "face": 0,
+              "y": 0.0
+            },
+            {
+              "t": 0.5727,
+              "x": 14.65,
+              "z": -3.5,
+              "motion": "marshwalk",
+              "face": 270,
+              "y": 0.0
+            },
+            {
+              "t": 0.5925,
+              "x": 13.15,
+              "z": -3.5,
+              "motion": "handout",
+              "face": 0,
+              "y": 0.0
+            },
+            {
+              "t": 0.6281,
+              "x": 13.15,
+              "z": -3.5,
+              "motion": "handout",
+              "face": 0,
+              "y": 0.0
+            },
+            {
+              "t": 0.6301,
+              "x": 13.15,
+              "z": -3.5,
+              "motion": "marshwalk",
+              "face": 270,
+              "y": 0.0
+            },
+            {
+              "t": 0.65,
+              "x": 11.55,
+              "z": -3.5,
+              "motion": "handout",
+              "face": 0,
+              "y": 0.0
+            },
+            {
+              "t": 0.6856,
+              "x": 11.55,
+              "z": -3.5,
+              "motion": "handout",
+              "face": 0,
+              "y": 0.0
+            },
+            {
+              "t": 0.6876,
+              "x": 11.55,
+              "z": -3.5,
+              "motion": "marshwalk",
+              "face": 270,
+              "y": 0.0
+            },
+            {
+              "t": 0.7054,
+              "x": 10.0,
+              "z": -4.15,
+              "motion": "walk",
+              "face": 240,
+              "y": 0.0
+            },
+            {
+              "t": 0.7074,
+              "x": 9.7,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8712,
+              "x": 9.7,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 0.2,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 9.7,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 1.0,
+              "y": 0.0
+            }
+          ],
+          "anwohner1": [
+            {
+              "t": 0,
+              "x": 10.3,
+              "z": -3.85,
+              "motion": "stand",
+              "face": 345.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.5298,
+              "x": 10.3,
+              "z": -3.85,
+              "motion": "stand",
+              "face": 345.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.5313,
+              "x": 11.2,
+              "z": -4.75,
+              "motion": "stand",
+              "face": 0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 0.6836,
+              "x": 11.2,
+              "z": -4.75,
+              "motion": "stand",
+              "face": 0,
+              "y": 0.0
+            },
+            {
+              "t": 0.6856,
+              "x": 11.2,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8712,
+              "x": 11.2,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 0.15,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 11.2,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 0.85,
+              "y": 0.0
+            }
+          ],
+          "anwohner2": [
+            {
+              "t": 0,
+              "x": 13.4,
+              "z": -3.6,
+              "motion": "stand",
+              "face": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.5298,
+              "x": 13.4,
+              "z": -3.6,
+              "motion": "stand",
+              "face": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.5313,
+              "x": 12.8,
+              "z": -4.75,
+              "motion": "stand",
+              "face": 0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 0.6261,
+              "x": 12.8,
+              "z": -4.75,
+              "motion": "stand",
+              "face": 0,
+              "y": 0.0
+            },
+            {
+              "t": 0.6281,
+              "x": 12.8,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8712,
+              "x": 12.8,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 0.15,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 12.8,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 0.85,
+              "y": 0.0
+            }
+          ],
+          "anwohner3": [
+            {
+              "t": 0,
+              "x": 15.6,
+              "z": -4.0,
+              "motion": "stand",
+              "face": 15.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.5298,
+              "x": 15.6,
+              "z": -4.0,
+              "motion": "stand",
+              "face": 15.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.5313,
+              "x": 14.3,
+              "z": -4.75,
+              "motion": "stand",
+              "face": 0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 0.5687,
+              "x": 14.3,
+              "z": -4.75,
+              "motion": "stand",
+              "face": 0,
+              "y": 0.0
+            },
+            {
+              "t": 0.5707,
+              "x": 14.3,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8712,
+              "x": 14.3,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 0.15,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 14.3,
+              "z": -4.75,
+              "motion": "roast",
+              "face": 0,
+              "toast": 0.85,
+              "y": 0.0
+            }
+          ],
+          "grillschild": [
+            {
+              "t": 0.0,
+              "x": 7.2,
+              "z": -3.25,
+              "motion": "show",
+              "face": 200,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.8654,
+              "x": 7.2,
+              "z": -3.25,
+              "motion": "show",
+              "face": 200,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.8674,
+              "x": 7.2,
+              "z": -3.25,
+              "motion": "show",
+              "face": 200,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 7.2,
+              "z": -3.25,
+              "motion": "show",
+              "face": 200,
+              "y": 0.0
+            }
+          ]
+        },
+        "stage": "siedlung",
+        "sfx": [
+          {
+            "t": 0.02,
+            "id": "brand-prasseln",
+            "volume": 0.45
+          },
+          {
+            "t": 0.0226,
+            "id": "geschenk-rascheln",
+            "volume": 0.5
+          },
+          {
+            "t": 0.5351,
+            "id": "zeitraffer",
+            "volume": 0.45
+          },
+          {
+            "t": 0.5426,
+            "id": "plopp",
+            "volume": 0.45
+          },
+          {
+            "t": 0.6001,
+            "id": "plopp",
+            "volume": 0.45
+          },
+          {
+            "t": 0.6575,
+            "id": "plopp",
+            "volume": 0.45
+          },
+          {
+            "t": 0.8712,
+            "id": "plopp",
+            "volume": 0.7
+          },
+          {
+            "t": 0.8824,
+            "id": "staunen",
+            "volume": 0.45
+          },
+          {
+            "t": 0.9163,
+            "id": "feuer-auflodern",
+            "volume": 0.35
+          }
+        ],
+        "sharpCuts": true
+      }
+    },
+    {
+      "card": "Mengenrabatt",
+      "speech": "C: Du rufst die Feuerwehr an und fragst nach Mengenrabatt, weil du die Nachbarhäuser auch angezündet hast.",
+      "dummyAction": "Karte: Der Dummy tippt auf seinem Handy. Szene: Er telefoniert lässig mit der Feuerwehr („Hm?“), ein Preisschild „MENGENRABATT“ ploppt neben ihm auf, er zeigt auf die Straße. Totale: auch die anderen Nachbarhäuser haben kleine bunte Cartoon-Flammen (wie es dazu kam, wird nicht gezeigt), die Nachbarn staunen vorn auf dem Gehweg, der Dummy zeigt Daumen hoch. Alle Häuser leer, niemand verletzt.",
+      "explanation": "Bei der Feuerwehr angerufen und direkt nach Mengenrabatt gefragt. Wenn schon, dann richtig.",
+      "sceneExtra": 0.0,
+      "choreography": {
+        "camera": [
+          {
+            "t": 0.0,
+            "pos": [
+              3.07,
+              2.89,
+              9.37
+            ],
+            "look": [
+              7.29,
+              1.05,
+              -5.35
+            ]
+          },
+          {
+            "t": 0.5019,
+            "pos": [
+              3.239,
+              2.816,
+              8.781
+            ],
+            "look": [
+              7.29,
+              1.05,
+              -5.35
+            ]
+          },
+          {
+            "t": 0.5055,
+            "pos": [
+              8.04,
+              1.8,
+              1.46
+            ],
+            "look": [
+              6.2,
+              1.29,
+              -3.59
+            ]
+          },
+          {
+            "t": 0.7122,
+            "pos": [
+              7.948,
+              1.774,
+              1.208
+            ],
+            "look": [
+              6.2,
+              1.29,
+              -3.59
+            ]
+          },
+          {
+            "t": 0.7156,
+            "pos": [
+              7.89,
+              2.22,
+              6.28
+            ],
+            "look": [
+              6.53,
+              1.05,
+              -3.37
+            ]
+          },
+          {
+            "t": 0.8809,
+            "pos": [
+              7.822,
+              2.162,
+              5.798
+            ],
+            "look": [
+              6.53,
+              1.05,
+              -3.37
+            ]
+          },
+          {
+            "t": 0.8836,
+            "pos": [
+              54.77,
+              10.14,
+              18.59
+            ],
+            "look": [
+              10.57,
+              0.61,
+              -8.82
+            ],
+            "fov": 56
+          },
+          {
+            "t": 1.0,
+            "pos": [
+              53.444,
+              9.854,
+              17.768
+            ],
+            "look": [
+              10.57,
+              0.61,
+              -8.82
+            ],
+            "fov": 56
+          }
+        ],
+        "actors": {
+          "haus": [
+            {
+              "t": 0,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8487,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8502,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 1,
+              "x": 0.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 0.0,
+              "y": 0.0
+            }
+          ],
+          "haus1": [
+            {
+              "t": 0,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 2.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8487,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 2.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8502,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 2.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 1,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 2.0,
+              "y": 0.0
+            }
+          ],
+          "haus2": [
+            {
+              "t": 0,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8487,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8502,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 1,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 1.0,
+              "y": 0.0
+            }
+          ],
+          "haus3": [
+            {
+              "t": 0,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8487,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8502,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 1,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 3.0,
+              "y": 0.0
+            }
+          ],
+          "haus4": [
+            {
+              "t": 0,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8487,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8502,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 1,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "mark": 4.0,
+              "y": 0.0
+            }
+          ],
+          "hausfeuer": [
+            {
+              "t": 0,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 1.0,
+              "smoke": 1.0,
+              "size": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8487,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 1.0,
+              "smoke": 1.0,
+              "size": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8502,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 1.0,
+              "smoke": 1.0,
+              "size": 0.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 1,
+              "x": 12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 1.0,
+              "smoke": 1.0,
+              "size": 0.0,
+              "y": 0.0
+            }
+          ],
+          "hausfeuer2": [
+            {
+              "t": 0.0,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.45,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.8482,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.45,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.8502,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.45,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.45,
+              "y": 0.0
+            }
+          ],
+          "hausfeuer3": [
+            {
+              "t": 0.0,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.5,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.8482,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.5,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.8502,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.5,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": -12.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.5,
+              "y": 0.0
+            }
+          ],
+          "hausfeuer4": [
+            {
+              "t": 0.0,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.55,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.8482,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.55,
+              "y": -30.0,
+              "hand": 0
+            },
+            {
+              "t": 0.8502,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.55,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": -24.0,
+              "z": -12.5,
+              "motion": "park",
+              "face": 180,
+              "fire": 0.8,
+              "smoke": 0.55,
+              "size": -0.55,
+              "y": 0.0
+            }
+          ],
+          "anwohner1": [
+            {
+              "t": 0,
+              "x": 10.3,
+              "z": -3.85,
+              "motion": "stand",
+              "face": 345.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8487,
+              "x": 10.3,
+              "z": -3.85,
+              "motion": "stand",
+              "face": 345.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8502,
+              "x": 7.2,
+              "z": 4.2,
+              "motion": "gape",
+              "face": 0.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 1,
+              "x": 7.2,
+              "z": 4.2,
+              "motion": "gape",
+              "face": 0.0,
+              "y": 0.0
+            }
+          ],
+          "anwohner2": [
+            {
+              "t": 0,
+              "x": 13.4,
+              "z": -3.6,
+              "motion": "stand",
+              "face": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8487,
+              "x": 13.4,
+              "z": -3.6,
+              "motion": "stand",
+              "face": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8502,
+              "x": 9.0,
+              "z": 4.0,
+              "motion": "gape",
+              "face": 350.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 1,
+              "x": 9.0,
+              "z": 4.0,
+              "motion": "gape",
+              "face": 350.0,
+              "y": 0.0
+            }
+          ],
+          "anwohner3": [
+            {
+              "t": 0,
+              "x": 15.6,
+              "z": -4.0,
+              "motion": "stand",
+              "face": 15.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8487,
+              "x": 15.6,
+              "z": -4.0,
+              "motion": "stand",
+              "face": 15.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8502,
+              "x": 16.0,
+              "z": 4.3,
+              "motion": "gape",
+              "face": 15.0,
+              "y": 0.0,
+              "cut": true
+            },
+            {
+              "t": 1,
+              "x": 16.0,
+              "z": 4.3,
+              "motion": "gape",
+              "face": 15.0,
+              "y": 0.0
+            }
+          ],
+          "dummy": [
+            {
+              "t": 0,
+              "x": 6.2,
+              "z": -3.6,
+              "motion": "markphone",
+              "face": 200,
+              "y": 0.0
+            },
+            {
+              "t": 0.5031,
+              "x": 6.2,
+              "z": -3.6,
+              "motion": "markphone",
+              "face": 200,
+              "y": 0.0
+            },
+            {
+              "t": 0.5046,
+              "x": 6.2,
+              "z": -3.6,
+              "motion": "chefhm",
+              "face": 200,
+              "brow": 0.0,
+              "cut": true,
+              "y": 0.0
+            },
+            {
+              "t": 0.5737,
+              "x": 6.2,
+              "z": -3.6,
+              "motion": "chefhm",
+              "face": 200,
+              "brow": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.7514,
+              "x": 6.2,
+              "z": -3.6,
+              "motion": "chefhm",
+              "face": 200,
+              "brow": 1.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.7528,
+              "x": 6.2,
+              "z": -3.6,
+              "motion": "callpoint",
+              "face": 160,
+              "brow": 0.0,
+              "y": 0.0
+            },
+            {
+              "t": 0.8482,
+              "x": 6.2,
+              "z": -3.6,
+              "motion": "callpoint",
+              "face": 160,
+              "y": 0.0
+            },
+            {
+              "t": 0.8502,
+              "x": 6.2,
+              "z": -3.6,
+              "motion": "thumbsup",
+              "face": 190,
+              "y": 0.0
+            },
+            {
+              "t": 1,
+              "x": 6.2,
+              "z": -3.6,
+              "motion": "thumbsup",
+              "face": 190,
+              "y": 0.0
+            }
+          ],
+          "smartphone": [
+            {
+              "t": 0,
+              "x": 0,
+              "z": 0,
+              "motion": "park",
+              "face": 0,
+              "y": 0.0,
+              "hand": 1.0,
+              "drop": -0.1
+            },
+            {
+              "t": 0.5046,
+              "x": 0,
+              "z": 0,
+              "motion": "park",
+              "face": 0,
+              "y": 0.0,
+              "hand": 1.0,
+              "drop": -0.1
+            },
+            {
+              "t": 0.5066,
+              "x": 0,
+              "z": 0,
+              "motion": "park",
+              "face": 0,
+              "y": -30.0,
+              "hand": 0,
+              "drop": -0.1
+            }
+          ],
+          "preisschild": [
+            {
+              "t": 0.0,
+              "x": 6.853,
+              "z": -3.203,
+              "motion": "show",
+              "face": 200,
+              "y": -30.0,
+              "text": "MENGENRABATT",
+              "hand": 0
+            },
+            {
+              "t": 0.7286,
+              "x": 6.853,
+              "z": -3.203,
+              "motion": "show",
+              "face": 200,
+              "y": -30.0,
+              "text": "MENGENRABATT",
+              "hand": 0
+            },
+            {
+              "t": 0.7306,
+              "x": 6.853,
+              "z": -3.203,
+              "motion": "show",
+              "face": 200,
+              "y": 2.55,
+              "text": "MENGENRABATT"
+            },
+            {
+              "t": 0.8502,
+              "x": 6.853,
+              "z": -3.203,
+              "motion": "show",
+              "face": 200,
+              "y": 2.55,
+              "text": "MENGENRABATT"
+            },
+            {
+              "t": 0.8522,
+              "x": 6.853,
+              "z": -3.203,
+              "motion": "show",
+              "face": 200,
+              "y": -30.0,
+              "text": "MENGENRABATT",
+              "hand": 0
+            }
+          ]
+        },
+        "stage": "siedlung",
+        "sfx": [
+          {
+            "t": 0.0207,
+            "id": "handy-waehlen",
+            "volume": 0.6
+          },
+          {
+            "t": 0.5115,
+            "id": "warteschleife",
+            "volume": 0.35
+          },
+          {
+            "t": 0.7341,
+            "id": "kasse-kling",
+            "volume": 0.8
+          },
+          {
+            "t": 0.8502,
+            "id": "brand-prasseln",
+            "volume": 0.7
+          },
+          {
+            "t": 0.8571,
+            "id": "staunen",
+            "volume": 0.5
+          },
+          {
+            "t": 0.8778,
+            "id": "gold-fanfare",
+            "volume": 0.35
+          }
+        ],
+        "sharpCuts": true
+      }
+    }
+  ],
+  "countdown": {
+    "speech": "Also, was machst du?",
+    "screen": "Stimm ab!"
+  },
+  "outro": {
+    "speech": "Schreib A, B oder C in die Kommentare, markier jemanden, dem das auch immer passiert, und folg gerne für mehr. Neue Video-Ideen? Ab in die Kommentare!",
+    "screen": "Kommentieren & folgen!",
+    "extra": "Neue Video-Ideen? Ab in die Kommentare!",
+    "extraCue": "Neue Video-Ideen"
+  },
+  "publishing": {
+    "description": "Das Haus deines Nachbarn brennt mal wieder – was machst du? 🔥 Marshmallows oder Mengenrabatt? Schreib A, B oder C in die Kommentare!\n\nNur zum Spaß. Alles bleibt rein comichaft und harmlos. 😄\n\n#waswürdestdutun #nachbarn #feuerwehr #marshmallows #comedy #quiz #dummy #spezial\n\nHinweis: Das gesamte Video ist KI-generiert.",
+    "pinnedComment": "Ich bin Team _. Und du? 👇"
+  },
+  "shots": {
+    "situation": {
+      "camera": [
+        {
+          "t": 0.0,
+          "pos": [
+            5.0,
+            3.4,
+            15.5
+          ],
+          "look": [
+            9.6,
+            3.4,
+            -9.0
+          ],
+          "fov": 50
+        },
+        {
+          "t": 0.4866,
+          "pos": [
+            5.276,
+            3.4,
+            14.03
+          ],
+          "look": [
+            9.6,
+            3.4,
+            -9.0
+          ],
+          "fov": 50
+        },
+        {
+          "t": 0.4902,
+          "pos": [
+            8.2,
+            3.2,
+            -0.6
+          ],
+          "look": [
+            12.0,
+            6.2,
+            -9.0
+          ],
+          "fov": 56
+        },
+        {
+          "t": 0.7182,
+          "pos": [
+            8.466,
+            3.41,
+            -1.188
+          ],
+          "look": [
+            12.0,
+            6.2,
+            -9.0
+          ],
+          "fov": 56
+        },
+        {
+          "t": 0.7215,
+          "pos": [
+            1.67,
+            2.77,
+            5.1
+          ],
+          "look": [
+            7.39,
+            0.69,
+            -5.66
+          ]
+        },
+        {
+          "t": 0.8584,
+          "pos": [
+            1.956,
+            2.666,
+            4.562
+          ],
+          "look": [
+            7.39,
+            0.69,
+            -5.66
+          ]
+        },
+        {
+          "t": 0.8612,
+          "pos": [
+            8.03,
+            1.8,
+            3.56
+          ],
+          "look": [
+            6.79,
+            0.66,
+            -4.14
+          ]
+        },
+        {
+          "t": 1.0,
+          "pos": [
+            7.956,
+            1.732,
+            3.098
+          ],
+          "look": [
+            6.79,
+            0.66,
+            -4.14
+          ]
+        }
+      ],
+      "actors": {
+        "haus": [
+          {
+            "t": 0,
+            "x": 0.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 0.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 0.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 0.0,
+            "y": 0.0
+          }
+        ],
+        "haus1": [
+          {
+            "t": 0,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 2.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 2.0,
+            "y": 0.0
+          }
+        ],
+        "haus2": [
+          {
+            "t": 0,
+            "x": 24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 1.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 1.0,
+            "y": 0.0
+          }
+        ],
+        "haus3": [
+          {
+            "t": 0,
+            "x": -12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 3.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": -12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 3.0,
+            "y": 0.0
+          }
+        ],
+        "haus4": [
+          {
+            "t": 0,
+            "x": -24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 4.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": -24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 4.0,
+            "y": 0.0
+          }
+        ],
+        "hausfeuer": [
+          {
+            "t": 0,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "fire": 1.0,
+            "smoke": 1.0,
+            "size": 0.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "fire": 1.0,
+            "smoke": 1.0,
+            "size": 0.0,
+            "y": 0.0
+          }
+        ],
+        "anwohner1": [
+          {
+            "t": 0,
+            "x": 10.3,
+            "z": -3.85,
+            "motion": "stand",
+            "face": 345.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 10.3,
+            "z": -3.85,
+            "motion": "stand",
+            "face": 345.0,
+            "y": 0.0
+          }
+        ],
+        "anwohner2": [
+          {
+            "t": 0,
+            "x": 13.4,
+            "z": -3.6,
+            "motion": "stand",
+            "face": 0.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 13.4,
+            "z": -3.6,
+            "motion": "stand",
+            "face": 0.0,
+            "y": 0.0
+          }
+        ],
+        "anwohner3": [
+          {
+            "t": 0,
+            "x": 15.6,
+            "z": -4.0,
+            "motion": "stand",
+            "face": 15.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 15.6,
+            "z": -4.0,
+            "motion": "stand",
+            "face": 15.0,
+            "y": 0.0
+          }
+        ],
+        "dummy": [
+          {
+            "t": 0,
+            "x": 6.4,
+            "z": -4.1,
+            "motion": "stand",
+            "face": 48.8,
+            "question": 0.0,
+            "y": 0.0
+          },
+          {
+            "t": 0.6877,
+            "x": 6.4,
+            "z": -4.1,
+            "motion": "stand",
+            "face": 48.8,
+            "y": 0.0
+          },
+          {
+            "t": 0.6897,
+            "x": 6.4,
+            "z": -4.1,
+            "motion": "watchtap",
+            "face": 48.8,
+            "y": 0.0
+          },
+          {
+            "t": 0.8335,
+            "x": 6.4,
+            "z": -4.1,
+            "motion": "watchtap",
+            "face": 48.8,
+            "question": 0.0,
+            "y": 0.0
+          },
+          {
+            "t": 0.8567,
+            "x": 6.4,
+            "z": -4.1,
+            "motion": "stand",
+            "face": 200,
+            "question": 0.0,
+            "y": 0.0
+          },
+          {
+            "t": 0.9109,
+            "x": 6.4,
+            "z": -4.1,
+            "motion": "stand",
+            "face": 200,
+            "question": 1.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 6.4,
+            "z": -4.1,
+            "motion": "stand",
+            "face": 200,
+            "question": 1.0,
+            "y": 0.0
+          }
+        ]
+      },
+      "stage": "siedlung",
+      "sfx": [
+        {
+          "t": 0.02,
+          "id": "brand-prasseln",
+          "volume": 0.75
+        },
+        {
+          "t": 0.4918,
+          "id": "feuer-auflodern",
+          "volume": 0.6
+        },
+        {
+          "t": 0.7361,
+          "id": "tick",
+          "volume": 0.5
+        },
+        {
+          "t": 0.9109,
+          "id": "plopp",
+          "volume": 0.5
+        }
+      ],
+      "sharpCuts": true
+    },
+    "countdown": {
+      "camera": [
+        {
+          "t": 0.0,
+          "pos": [
+            17.98,
+            3.72,
+            47.28
+          ],
+          "look": [
+            1.9,
+            4.91,
+            -3.11
+          ]
+        },
+        {
+          "t": 1.0,
+          "pos": [
+            17.337,
+            3.768,
+            45.264
+          ],
+          "look": [
+            1.9,
+            4.91,
+            -3.11
+          ]
+        }
+      ],
+      "actors": {
+        "haus": [
+          {
+            "t": 0,
+            "x": 0.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 0.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 0.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 0.0,
+            "y": 0.0
+          }
+        ],
+        "haus1": [
+          {
+            "t": 0,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 2.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 2.0,
+            "y": 0.0
+          }
+        ],
+        "haus2": [
+          {
+            "t": 0,
+            "x": 24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 1.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 1.0,
+            "y": 0.0
+          }
+        ],
+        "haus3": [
+          {
+            "t": 0,
+            "x": -12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 3.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": -12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 3.0,
+            "y": 0.0
+          }
+        ],
+        "haus4": [
+          {
+            "t": 0,
+            "x": -24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 4.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": -24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 4.0,
+            "y": 0.0
+          }
+        ],
+        "hausfeuer": [
+          {
+            "t": 0,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "fire": 0.85,
+            "smoke": 0.9,
+            "size": 0.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "fire": 0.85,
+            "smoke": 0.9,
+            "size": 0.0,
+            "y": 0.0
+          }
+        ],
+        "anwohner1": [
+          {
+            "t": 0,
+            "x": 9.0,
+            "z": -4.0,
+            "motion": "stand",
+            "face": 200.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 9.0,
+            "z": -4.0,
+            "motion": "stand",
+            "face": 200.0,
+            "y": 0.0
+          }
+        ],
+        "anwohner2": [
+          {
+            "t": 0,
+            "x": 10.3,
+            "z": -4.3,
+            "motion": "stand",
+            "face": 190.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 10.3,
+            "z": -4.3,
+            "motion": "stand",
+            "face": 190.0,
+            "y": 0.0
+          }
+        ],
+        "anwohner3": [
+          {
+            "t": 0,
+            "x": 4.9,
+            "z": -4.3,
+            "motion": "stand",
+            "face": 160.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 4.9,
+            "z": -4.3,
+            "motion": "stand",
+            "face": 160.0,
+            "y": 0.0
+          }
+        ],
+        "dummy": [
+          {
+            "t": 0,
+            "x": 6.6,
+            "z": -3.7,
+            "motion": "stand",
+            "face": 185,
+            "question": 1.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 6.6,
+            "z": -3.7,
+            "motion": "stand",
+            "face": 185,
+            "question": 1.0,
+            "y": 0.0
+          }
+        ]
+      },
+      "stage": "siedlung",
+      "sharpCuts": true
+    },
+    "outro": {
+      "camera": [
+        {
+          "t": 0.0,
+          "pos": [
+            11.62,
+            2.69,
+            28.34
+          ],
+          "look": [
+            7.06,
+            2.61,
+            -4.08
+          ]
+        },
+        {
+          "t": 1.0,
+          "pos": [
+            11.392,
+            2.686,
+            26.719
+          ],
+          "look": [
+            7.06,
+            2.61,
+            -4.08
+          ]
+        }
+      ],
+      "actors": {
+        "haus": [
+          {
+            "t": 0,
+            "x": 0.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 0.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 0.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 0.0,
+            "y": 0.0
+          }
+        ],
+        "haus1": [
+          {
+            "t": 0,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 2.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 2.0,
+            "y": 0.0
+          }
+        ],
+        "haus2": [
+          {
+            "t": 0,
+            "x": 24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 1.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 1.0,
+            "y": 0.0
+          }
+        ],
+        "haus3": [
+          {
+            "t": 0,
+            "x": -12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 3.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": -12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 3.0,
+            "y": 0.0
+          }
+        ],
+        "haus4": [
+          {
+            "t": 0,
+            "x": -24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 4.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": -24.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "mark": 4.0,
+            "y": 0.0
+          }
+        ],
+        "hausfeuer": [
+          {
+            "t": 0,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "fire": 0.85,
+            "smoke": 0.9,
+            "size": 0.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 12.0,
+            "z": -12.5,
+            "motion": "park",
+            "face": 180,
+            "fire": 0.85,
+            "smoke": 0.9,
+            "size": 0.0,
+            "y": 0.0
+          }
+        ],
+        "anwohner1": [
+          {
+            "t": 0,
+            "x": 9.0,
+            "z": -4.0,
+            "motion": "stand",
+            "face": 200.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 9.0,
+            "z": -4.0,
+            "motion": "stand",
+            "face": 200.0,
+            "y": 0.0
+          }
+        ],
+        "anwohner2": [
+          {
+            "t": 0,
+            "x": 10.3,
+            "z": -4.3,
+            "motion": "stand",
+            "face": 190.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 10.3,
+            "z": -4.3,
+            "motion": "stand",
+            "face": 190.0,
+            "y": 0.0
+          }
+        ],
+        "anwohner3": [
+          {
+            "t": 0,
+            "x": 4.9,
+            "z": -4.3,
+            "motion": "stand",
+            "face": 160.0,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 4.9,
+            "z": -4.3,
+            "motion": "stand",
+            "face": 160.0,
+            "y": 0.0
+          }
+        ],
+        "dummy": [
+          {
+            "t": 0,
+            "x": 6.6,
+            "z": -3.7,
+            "motion": "stand",
+            "face": 185,
+            "question": 0.0,
+            "y": 0.0
+          },
+          {
+            "t": 0.12,
+            "x": 6.6,
+            "z": -3.7,
+            "motion": "wave",
+            "face": 185,
+            "y": 0.0
+          },
+          {
+            "t": 1,
+            "x": 6.6,
+            "z": -3.7,
+            "motion": "wave",
+            "face": 185,
+            "y": 0.0
+          }
+        ]
+      },
+      "stage": "siedlung",
+      "sharpCuts": true
+    }
+  }
+}

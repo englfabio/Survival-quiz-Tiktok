@@ -1473,6 +1473,34 @@
       "duration": 2.0,
       "loop": false,
       "promptInfluence": 0.6
+    },
+    {
+      "id": "brand-prasseln",
+      "prompt": "Cartoon house fire, big roaring crackling flames, wood popping, playful animated comedy style, no screams, no sirens, no music",
+      "duration": 4,
+      "loop": false,
+      "promptInfluence": 0.5
+    },
+    {
+      "id": "trillerpfeife",
+      "prompt": "Single short sharp coach whistle blow, sports training, clean",
+      "duration": 1,
+      "loop": false,
+      "promptInfluence": 0.7
+    },
+    {
+      "id": "schlauch-rollen",
+      "prompt": "Fire hose being unrolled quickly across concrete, canvas hose slapping and rolling, comedic fast-forward",
+      "duration": 2,
+      "loop": false,
+      "promptInfluence": 0.5
+    },
+    {
+      "id": "kasse-kling",
+      "prompt": "Old cash register ka-ching, bell and drawer opening, comedic, clean",
+      "duration": 1.2,
+      "loop": false,
+      "promptInfluence": 0.7
     }
   ]
 }

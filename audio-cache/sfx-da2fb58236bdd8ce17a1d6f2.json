@@ -1,0 +1,9 @@
+{
+  "endpoint": "sound-generation",
+  "modelId": "eleven_text_to_sound_v3",
+  "prompt": "Old cash register ka-ching, bell and drawer opening, comedic, clean",
+  "duration": 1.2,
+  "loop": false,
+  "promptInfluence": 0.7,
+  "createdAt": "2026-12-01T13:56:50.203Z"
+}

@@ -83,20 +83,20 @@ export const HouseFire = ({fire, smoke, time, size = 0, seed = 1}: {fire: number
     const take = () => seeds[i++ % seeds.length];
     // aus jedem Fenster vorn: Zungen an der Oberkante, schlagen an der Fassade hoch
     FRONT_WINDOWS.forEach(([x, y]) => {
-      for (let k = 0; k < 7; k++) {
+      for (let k = 0; k < 5; k++) {
         const p = take();
-        out.push({x: x + (p.u - 0.5) * 1.0, y: y - 0.55 + p.v * 0.5, z: d / 2 + 0.12 + p.v * 0.25, s: (2.6 + p.s * 2.2) * big, h: (0.9 + p.h * 1.3) * big, ph: p.ph, f: p.f, c: p.c, lean: -0.28 + p.lean * 0.5, dir: Math.PI / 2});
+        out.push({x: x + (p.u - 0.5) * 0.9, y: y - 0.5 + p.v * 0.45, z: d / 2 + 0.12 + p.v * 0.2, s: (1.6 + p.s * 1.3) * big, h: (0.55 + p.h * 0.85) * big, ph: p.ph, f: p.f, c: p.c, lean: -0.28 + p.lean * 0.5, dir: Math.PI / 2});
       }
     });
     // Seitenfenster (je eines unten) für Rundum-Ansichten
     [-1, 1].forEach((sx) => {
       for (let k = 0; k < 5; k++) {
         const p = take();
-        out.push({x: sx * (w / 2 + 0.12), y: 1.0 + p.v * 0.5, z: -1.6 + (p.u - 0.5) * 1.0, s: (2.4 + p.s * 2) * big, h: (0.8 + p.h * 1.1) * big, ph: p.ph, f: p.f, c: p.c, lean: p.lean * 0.5, dir: 0});
+        out.push({x: sx * (w / 2 + 0.12), y: 1.0 + p.v * 0.5, z: -1.6 + (p.u - 0.5) * 1.0, s: (1.5 + p.s * 1.2) * big, h: (0.5 + p.h * 0.8) * big, ph: p.ph, f: p.f, c: p.c, lean: p.lean * 0.5, dir: 0});
       }
     });
     // Dach: entlang der Dachflächen + am First riesige Zungen
-    const nRoof = Math.round(34 * Math.min(1, f + 0.2));
+    const nRoof = Math.round(22 * Math.min(1, f + 0.2));
     for (let k = 0; k < nRoof; k++) {
       const p = take();
       const along = (p.u - 0.5) * (w + 0.2);
@@ -104,7 +104,7 @@ export const HouseFire = ({fire, smoke, time, size = 0, seed = 1}: {fire: number
       const up = Math.abs(p.v - 0.5) * 2; // 0 = First … 1 = Traufe
       const yy = wallH + roofH * (1 - up) - 0.15;
       const zz = side * (d / 2 + 0.4) * up;
-      out.push({x: along, y: yy, z: zz, s: (3.2 + p.s * 3) * big, h: (1.3 + p.h * 2.2) * big * (1 + Math.max(0, f - 1) * 0.8), ph: p.ph, f: p.f, c: p.c, lean: p.lean, dir: p.dir});
+      out.push({x: along, y: yy, z: zz, s: (2.0 + p.s * 1.8) * big, h: (0.9 + p.h * 1.5) * big * (1 + Math.max(0, f - 1) * 0.8), ph: p.ph, f: p.f, c: p.c, lean: p.lean, dir: p.dir});
     }
     return out;
   }, [seeds, fire, big, w, d, wallH, roofH]);

@@ -1,0 +1,9 @@
+{
+  "endpoint": "sound-generation",
+  "modelId": "eleven_text_to_sound_v3",
+  "prompt": "Cartoon house fire, big roaring crackling flames, wood popping, playful animated comedy style, no screams, no sirens, no music",
+  "duration": 4,
+  "loop": false,
+  "promptInfluence": 0.5,
+  "createdAt": "2026-12-01T13:56:44.118Z"
+}

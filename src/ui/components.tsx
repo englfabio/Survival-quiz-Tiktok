@@ -1034,9 +1034,11 @@ export const CounterBadge = ({items, t, sectionFrames, top, left}: {items: {t: n
           justifyContent: 'center',
           fontFamily: T.font,
           fontWeight: 800,
-          fontSize: 104,
+          fontSize: text.includes('\n') ? 66 : 104,
           color: T.black,
-          lineHeight: 1,
+          lineHeight: 0.95,
+          whiteSpace: 'pre-line',
+          textAlign: 'center',
         }}
       >
         {text}
