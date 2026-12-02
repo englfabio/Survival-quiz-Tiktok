@@ -1195,7 +1195,7 @@ Es gibt eine Hilfsansicht, die diese Bereiche einblendet (Prop `showSafeZones`).
   `sceneLead` 0,6 s, Abstimmung 5,6 s) → 64,3 s MIT Abstimmung. Kontrolle scribe_v2 (alle neuen Clips): korrekt. Choreografie:
   `python3 scripts/spezial-nachbar-brennt-choreo.py` (prüft `check_b`: Marshmallow-Spitze über den Zaun, vor der Fassade; `check_c`: die anderen Häuser
   brennen erst ab dem Schnitt zur Totale – wie es dazu kam, wird nicht gezeigt; `check_cams`). Bühnenwechsel in A zum Übungsplatz und zurück. Karten extrem
-  kurz (Wunsch Inhaber), Kartenbild nur Ausgangslage. Standbilder in review/spezial-nachbar-brennt/phase1/. Finales Video: review/final/spezial-nachbar-brennt.mp4.
+  kurz (Wunsch Inhaber), Kartenbild nur Ausgangslage. Standbilder in review/spezial-nachbar-brennt/phase1/. Finales Video: review/final/spezial-nachbar-brennt.mp4 (64,3 s). **Vom Inhaber freigegeben.**
 - Cloud-Hinweis: Node braucht `--use-env-proxy` (steht schon in den npm-Befehlen).
 
 ## Soundeffekte (ElevenLabs)
